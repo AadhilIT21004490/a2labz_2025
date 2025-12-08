@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "e-commerce",
+    "title": "E-Commerce Application",
+    "title2": "E-Commerce Application + Advanced Dashboard",
+    "subtitle": "E-Commerce Web Application Development",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/ecom.jpg",
+    "description": "We build robust, scalable, and conversion-focused e-commerce web applications tailored to your business goals...",
+    "features": [
+      "Product Management",
+      "Shopping Cart & Checkout",
+      "Payment Gateway Integration",
+      "Shipping & Order Management",
+      "SEO & Marketing Tools",
+      "Admin Dashboard",
+      "Multi-vendor marketplace setup",
+      "Progressive Web App (PWA)",
+      "AI-based product recommendations",
+      "Live chat & chatbot integration",
+      "Infographic design"
+    ]
+  },
+  {
+    "slug": "software",
+    "title": "Software Development",
+    "title2": "Custom Software Development Solutions",
+    "subtitle": "Building Reliable and Scalable Software Tailored to Your Needs",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/sw.jpg",
+    "description": "We design and develop custom software solutions to solve your unique business challenges. From internal tools to full-scale enterprise systems, we follow best practices in architecture, coding, and deployment to ensure performance, security, and long-term value.",
+    "features": [
+        "End-to-End Software Development",
+        "Business Process Automation",
+        "Enterprise Application Development",
+        "Custom CRM & ERP Systems",
+        "API & Microservice Architecture",
+        "Cross-Platform Compatibility",
+        "Scalable Backend Infrastructure",
+        "Agile Development Methodology",
+        "Ongoing Support & Maintenance",
+        "Cloud Deployment & CI/CD Integration"
+    ]
+   },
+    {
+    "slug": "data-science-ai",
+    "title": "Data Science & AI Solutions",
+    "title2": "Advanced Data Science & AI Solutions",
+    "subtitle": "Empowering Businesses with Smart, Data-Driven Intelligence",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/ml.jpg",
+    "description": "We help businesses harness the power of data and artificial intelligence to drive smarter decisions, automate operations, and unlock new opportunities. From predictive analytics to intelligent automation, we develop AI solutions tailored to your unique challenges.",
+    "features": [
+        "Predictive Analytics",
+        "Machine Learning Model Development",
+        "Natural Language Processing (NLP)",
+        "Computer Vision Solutions",
+        "Data Engineering & Visualization",
+        "Chatbots & Virtual Assistants",
+        "Recommendation Engines",
+        "AI Model Deployment & Monitoring",
+        "Big Data Integration",
+        "Business Intelligence Dashboards"
+    ]
+    },
+    {
+    "slug": "ux-ui-design",
+    "title": "UX/UI Design",
+    "title2": "User-Centered UX/UI Design",
+    "subtitle": "Creating Intuitive, Modern, and Engaging Interfaces",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/ux_ui.jpg",
+    "description": "We craft beautiful and user-friendly interfaces that deliver exceptional digital experiences. Our design process is driven by user research, usability principles, and modern aesthetics to ensure your product not only looks good but feels right.",
+    "features": [
+        "User Research & Personas",
+        "Wireframing & Prototyping",
+        "Interactive Design Systems",
+        "Mobile-First Responsive Design",
+        "UI Component Design",
+        "User Flow Optimization",
+        "Design System Creation",
+        "Branding & Visual Identity",
+        "Figma/Adobe XD Based Designs",
+        "Developer Handoff Support"
+    ]
+    },
+    {
+    "slug": "mobile-app",
+    "title": "Mobile App Development",
+    "title2": "iOS & Android Mobile App Development",
+    "subtitle": "Building High-Performance Mobile Experiences",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/mobile.jpg",
+    "description": "We develop custom mobile applications that offer seamless user experiences across iOS and Android platforms. From design to deployment, we help you bring your app ideas to life with robust technology and beautiful UI.",
+    "features": [
+        "Native & Cross-Platform Apps",
+        "Flutter / React Native Development",
+        "Backend Integration",
+        "Push Notifications",
+        "In-App Purchases",
+        "Real-time Chat Integration",
+        "App Store & Play Store Deployment",
+        "Analytics Integration",
+        "Custom UI/UX",
+        "Performance Optimization"
+    ]
+    },
+    {
+    "slug": "cloud-solutions",
+    "title": "Cloud Solutions",
+    "title2": "Scalable & Secure Cloud Infrastructure",
+    "subtitle": "Empowering Businesses with Cloud Technology",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/cloud.jpg",
+    "description": "We help businesses migrate, manage, and optimize their operations in the cloud. Our cloud solutions are designed for scalability, security, and cost-efficiency — ensuring your business stays future-ready.",
+    "features": [
+        "Cloud Migration Services",
+        "AWS / Azure / Google Cloud Setup",
+        "DevOps & CI/CD Pipeline Integration",
+        "Database Hosting & Management",
+        "Auto-Scaling & Load Balancing",
+        "Cloud Storage Solutions",
+        "Serverless Architecture",
+        "Cloud Security & Compliance",
+        "Backup & Disaster Recovery",
+        "Monitoring & Logging"
+    ]
+    },
+    {
+    "slug": "branding",
+    "title": "Creative Branding & Identity",
+    "title2": "Logo, Stationery, and Visual Identity Design",
+    "subtitle": "Crafting Brands That Leave a Lasting Impression",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/brand.jpg",
+    "description": "We design brand identities that resonate. From logos to complete corporate branding kits, our designs are tailored to communicate your business's essence and connect with your audience.",
+    "features": [
+        "Logo Design (Minimal, Iconic, Symbolic)",
+        "Letterhead Design",
+        "Business Card Design",
+        "Envelope & Folder Design",
+        "T-shirt & Merchandise Design",
+        "Social Media Branding",
+        "Brand Guidelines Document",
+        "Color Palette & Typography",
+        "Packaging Design (if applicable)",
+        "Print-Ready Assets"
+    ]
+    },
+    {
+    "slug": "custom-web-app",
+    "title": "Custom Web Application Development",
+    "title2": "Tailor-Made Web Applications for Your Business",
+    "subtitle": "Solving Complex Problems with Smart Web Applications",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/cw.jpg",
+    "description": "We design and develop custom web applications tailored to your unique business needs. Whether it's a CRM, booking system, ERP, or internal tool — we turn ideas into scalable digital solutions.",
+    "features": [
+        "Custom CRM & ERP Systems",
+        "SaaS Product Development",
+        "Booking & Scheduling Platforms",
+        "Inventory & Order Management Systems",
+        "Secure Admin Panels",
+        "Role-Based Access Control",
+        "API Integration & Microservices",
+        "Scalable Database Architecture",
+        "Real-Time Features (e.g. chat, live tracking)",
+        "Custom Reporting & Analytics"
+    ]
+    },
+    {
+    "slug": "company-website",
+    "title": "Company Website Development",
+    "title2": "Professional Business Website Development",
+    "subtitle": "Establish a Strong Online Presence with a Stunning Website",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/company.jpg",
+    "description": "We build responsive and SEO-optimized company websites that reflect your brand and communicate your value. Perfect for businesses looking to build credibility, attract leads, and grow their digital footprint.",
+    "features": [
+        "Responsive Design",
+        "Custom CMS or Headless CMS",
+        "Blog & News Integration",
+        "Contact & Lead Forms",
+        "SEO Optimization",
+        "Multi-language Support",
+        "Client Testimonials & Case Studies",
+        "Newsletter Integration",
+        "Analytics & Tracking",
+        "Hosting & Domain Setup Support"
+    ]
+    },
+    {
+    "slug": "seo",
+    "title": "SEO Operations",
+    "title2": "Search Engine Optimization Services",
+    "subtitle": "Boost Your Online Visibility & Drive Organic Traffic",
+    "bgSrc": "/images/service_hero_bg.jpeg",
+    "image": "/images/seo.jpg",
+    "description": "Our SEO services are designed to improve your website’s visibility, rankings, and traffic across search engines. We use data-driven strategies to optimize on-page elements, content, technical structure, and off-site signals to drive long-term growth.",
+    "features": [
+        "Website SEO Audit",
+        "Keyword Research & Strategy",
+        "On-Page SEO Optimization",
+        "Technical SEO Fixes",
+        "Content Planning & Optimization",
+        "Backlink Building & Outreach",
+        "Local SEO Setup (Google My Business)",
+        "Performance Tracking & Reporting",
+        "Competitor Analysis",
+        "SEO for E-Commerce & Blogs"
+    ]
+    }
+
+
+
+
+]
