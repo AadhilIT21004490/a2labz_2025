@@ -4,6 +4,7 @@ import Cta from "@/app/ui/Cta";
 import Div from "@/app/ui/Div";
 import FunFact from "@/app/ui/FunFact";
 import PageHeading from "@/app/ui/PageHeading";
+import FounderMessage from "@/app/ui/FounderMessage";
 import SectionHeading from "@/app/ui/SectionHeading";
 import TeamSlider from "@/app/ui/Slider/TeamSlider";
 import Spacing from "@/app/ui/Spacing";
@@ -111,6 +112,19 @@ export default function AboutPage() {
         />
       </Div>
       {/* End Fun Fact Section */}
+
+      {/* Start Founder Message Section */}
+      <div className="container">
+      <Spacing lg="25" md="55" />
+
+        <SectionHeading
+        title="Our Leaderships"
+        subtitle=""
+        ></SectionHeading>
+      </div>
+      <FounderMessage />
+
+      {/* End Founder Message Section */}
 
       {/* Start Why Choose Section */}
       <Spacing lg="100" md="80" />
