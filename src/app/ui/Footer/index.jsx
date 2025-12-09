@@ -8,12 +8,12 @@ import TextWidget from '../Widget/TextWidget';
 
 const copyrightLinks = [
   {
-    title: 'Terms of Use',
-    href: '/',
+    title: 'Terms and Conditions',
+    href: '/terms',
   },
   {
     title: 'Privacy Policy',
-    href: '/',
+    href: '/privacy',
   },
 ];
 
