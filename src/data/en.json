@@ -1,0 +1,48 @@
+{
+  "home": {
+    "title": "We build your<br/>IT Solutions",
+    "subtitle": "We create exceptional digital products and AI solutions, partnering with startups and enterprises globally to build innovative technologies that drive results.",
+    "btnText":"Get a Quote",
+    "socialBtn":"Follow Us",
+    "funFactTitle":"Our Story",
+    "funFactSub":"With happy clients around the world and a passionate, skilled team, our continued success is no coincidence — it’s the result of talent, trust, and teamwork.",
+    "serviceTitle":"Services we can help you with",
+    "serviceSubTitle":"What Can We Do",
+    "serviceBtnText":"See All Services",
+    "Card1Title":"E_Commerce Web App",
+    "Card2Title":"Mobile App Development",
+    "Card3Title":"Company Websites",
+    "Card4Title":"Data Science & Ai Solutions",
+    "portfolioTitle":"Portfolio to explore",
+    "portfolioSubtitle":"Latest Projects",
+    "movingText":"Our reputed world wide partners",
+    "ctaTitle":"Let’s disscus, make <br />something <i>cool</i> together",
+    "ctaBtnText":"Apply For Meeting"
+
+  },
+
+  "about": {
+    "title": "Learn more about us, our values & how we build great software",
+    "linktext": "About Us",
+    "sectionHeading": "Your trusted partner for business",
+    "sectionSubHeading": "About Our Journey",
+    "description": "Founded in 2019, A2 Labz began as a digital agency dedicated to helping businesses establish their online presence and meet their digital needs. Through commitment, creativity, and client-focused delivery, we quickly earned a strong reputation in the industry. As our client base grew, so did our team. Within a year, we expanded our capabilities into full-scale IT and software development, enabling us to deliver powerful technology solutions that streamlined operations and accelerated business growth. Today, our portfolio includes successful projects for both local and international clients, built with precision, quality, and long-term value. With the evolution of technology, we embraced the next leap—Artificial Intelligence and Data Science. We now empower organizations to make smarter, data-driven decisions and leverage advanced AI solutions to boost efficiency, scalability, and innovation. At A2 Labz, we don’t just build products — we build partnerships. Our mission is to deliver solutions that help businesses grow, stay competitive, and transform digitally.",
+    "funFactTitle":"Our Story",
+    "funFactSub":"With happy clients around the world and a passionate, skilled team, our continued success is no coincidence — it’s the result of talent, trust, and teamwork.",
+    "whyChooseTitle": "Highly experienced team with us",
+    "whyChooseSubHeading": "Why Choose Us",
+    "whyChooseDescription": "At A2 Labz, we don’t just build products — we build partnerships. Our mission is to deliver solutions that help businesses grow, stay competitive, and transform digitally.",
+    "whyBullet1": "Proven track record with satisfied clients from around the world",
+    "whyBullet2": "Dedicated and talented team committed to excellence",
+    "whyBullet3": "Future-ready solutions powered by AI, automation, and modern technologies",
+    "whyBullet4": "Transparent communication and a smooth, collaborative workflow",
+    "whyBullet5": "Quality first approach with long-term support and reliability",
+    "ctaTitle":"Let’s disscus, make <br />something <i>cool</i> together",
+    "ctaBtnText":"Apply For Meeting",
+    "faqTitle": "FAQ Category",
+    "list1": "Service related",
+    "list2": "Support",
+    "list3": "Project Delivery",
+    "list4": "Timeline"
+  }
+}
