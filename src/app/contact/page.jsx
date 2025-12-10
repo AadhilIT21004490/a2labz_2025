@@ -50,7 +50,7 @@ export default function ContactPage() {
                 <Spacing lg="20" md="20" />
               </Div>
               <Div className="col-sm-12">
-                <label className="cs-primary_color">Mobile*</label>
+                <label className="cs-primary_color">Description*</label>
                 <textarea
                   cols="30"
                   rows="7"

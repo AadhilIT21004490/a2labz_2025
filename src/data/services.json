@@ -43,6 +43,27 @@
     ]
    },
     {
+        "slug": "ai-agents",
+        "title": "Intelligent AI Agents for Smarter, Faster Workflows",
+        "title2": "Custom Ai Agent Solutions Development",
+        "subtitle": "Building Reliable and Tailored Ai Agent System to Your Needs",
+        "bgSrc": "/images/service_hero_bg.jpeg",
+        "image": "/images/sw.jpg",
+        "description": "We design and develop custom AI agents that automate repetitive tasks, streamline workflows, and enhance user experiences. Whether you need intelligent web automations, task-driven agents, or voice-powered AI systems using VAPI, we build AI solutions that deliver measurable business outcomes.",
+        "features": [
+            "Multi-Step Workflow Automation",
+            "Custom Task-Driven AI Agents",
+            "Voice-Powered AI Agents (VAPI)",
+            "AI Websites & Smart Web Apps",
+            "Autonomous Agents With Memory",
+            "AI Data Processing & Insights",
+            "Real-Time AI Integrations",
+            "Intelligent Customer Support Bots",
+            "Secure & Scalable AI Architecture",
+            "Full Automation Monitoring & Logs"
+        ]
+    },
+    {
     "slug": "data-science-ai",
     "title": "Data Science & AI Solutions",
     "title2": "Advanced Data Science & AI Solutions",

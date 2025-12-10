@@ -19,11 +19,11 @@ const copyrightLinks = [
 
 const serviceMenu = [
   {
-    title: 'UI/UX design',
-    href: '/service/ux-ui-design',
+    title: 'Custom AI Agents',
+    href: '/service/a-agents',
   },
   {
-    title: 'Ai Solutions',
+    title: 'Data Science Solutions',
     href: '/service/data-science-ai',
   },
   {

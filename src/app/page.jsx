@@ -7,12 +7,8 @@ import Hero from '@/app/ui/Hero';
 import MovingText from '@/app/ui/MovingText';
 import SectionHeading from '@/app/ui/SectionHeading';
 import PortfolioSlider from '@/app/ui/Slider/PortfolioSlider';
-import PostSlider from '@/app/ui/Slider/PostSlider';
-import TeamSlider from '@/app/ui/Slider/TeamSlider';
 import TestimonialSlider from '@/app/ui/Slider/TestimonialSlider';
-import TimelineSlider from '@/app/ui/Slider/TimelineSlider';
 import Spacing from '@/app/ui/Spacing';
-import VideoModal from '@/app/ui/VideoModal';
 import Card from './ui/Card';
 import portfolioData from "@/data/portfolioData.json";
 import dynamic from "next/dynamic";
@@ -71,7 +67,7 @@ export default function Home() {
     <>
       {/* Start Hero Section */}
       <Hero
-        title="We build your<br/>IT Solutions"
+        title="We build your<br/> IT Solutions"
         subtitle="We create exceptional digital products and AI solutions, partnering with startups and enterprises globally to build innovative technologies that drive results."
         btnText="Get a Quote"
         btnLink="/contact"
@@ -122,8 +118,8 @@ export default function Home() {
                 <Div className="col-lg-3 col-sm-6 cs-hidden_mobile"></Div>
                 <Div className="col-lg-3 col-sm-6">
                   <Card
-                    title="Mobile App Development"
-                    link="/service/mobile-app"
+                    title="Ai Agents Development"
+                    link="/service/ai-agents"
                     src="/images/mobile.jpg"
                     alt="Service"
                   />

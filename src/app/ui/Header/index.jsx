@@ -212,6 +212,14 @@ export default function Header({ variant }) {
                           </li>
                           <li>
                             <Link
+                              href="/service/ai-agents"
+                              onClick={() => setMobileToggle(false)}
+                            >
+                              AI-Powered Workflow Automation & Custom Agents
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
                               href="/service/software"
                               onClick={() => setMobileToggle(false)}
                             >
