@@ -12,7 +12,7 @@ export default function ContactInfoWidget({withIcon, title}) {
         </li>
         <li>
           {withIcon?<span className='cs-accent_color'><Icon icon="mdi:envelope" /></span>:''}
-          contact@a2labz.com
+          contact.a2labz@gmail.com
         </li>
         <span style={{ color: "white" }}><strong>Sri Lanka</strong></span>
         <img className='m-1' src='/images/lk.png' alt='sri lanka' width={30} />

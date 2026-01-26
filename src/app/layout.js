@@ -18,9 +18,11 @@ const openSans = Open_Sans({
   variable: '--secondary-font',
 });
 
-export default function RootLayout({ children }) {
+export default function RootLayout({ children, params }) {
+const lang = params.lang || "en";
+
   return (
-    <html lang="en">
+    <html lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
       <head>
         <meta name="author" content="Laralink" />
         <link rel="icon" href="/images/favicon.ico" sizes="any" />

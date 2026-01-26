@@ -6,6 +6,7 @@ import DropDown from './DropDown';
 import ContactInfoWidget from '../Widget/ContactInfoWidget';
 import Newsletter from '../Widget/Newsletter';
 import SocialWidget from '../Widget/SocialWidget';
+import LanguageSwitcher from '../LangSwitch';
 
 export default function Header({ variant }) {
   const [isSticky, setIsSticky] = useState(false);
@@ -399,6 +400,11 @@ export default function Header({ variant }) {
                   >
                     <span></span>
                   </span>
+
+                  {/* <div className='mx-5 d-flex justify-content-end justify-content-lg-start'>
+                    <LanguageSwitcher/>
+                  </div> */}
+                
                 </Div>
               </Div>
               <Div className="cs-main_header_right">

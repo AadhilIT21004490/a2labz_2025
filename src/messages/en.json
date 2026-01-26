@@ -1,0 +1,84 @@
+{
+  "home": {
+    "title": "We build your<br/>IT Solutions",
+    "subtitle": "We create exceptional digital products and AI solutions, partnering with startups and enterprises globally to build innovative technologies that drive results.",
+    "btnText":"Get a Quote",
+    "socialBtn":"Follow Us",
+    "funFactTitle":"Our Story",
+    "funFactSub":"With happy clients around the world and a passionate, skilled team, our continued success is no coincidence — it’s the result of talent, trust, and teamwork.",
+    "serviceTitle":"Services we can help you with",
+    "serviceSubTitle":"What Can We Do",
+    "serviceBtnText":"See All Services",
+    "Card1Title":"E_Commerce Web App",
+    "Card2Title":"Mobile App Development",
+    "Card3Title":"Company Websites",
+    "Card4Title":"Data Science & Ai Solutions",
+    "portfolioTitle":"Portfolio to explore",
+    "portfolioSubtitle":"Latest Projects",
+    "movingText":"Our reputed world wide partners",
+    "ctaTitle":"Let’s disscus, make <br />something <i>cool</i> together",
+    "ctaBtnText":"Apply For Meeting"
+
+  },
+
+  "about": {
+    "title": "Learn more about us, our values & how we build great software",
+    "linktext": "About Us",
+    "sectionHeading": "Your trusted partner for business",
+    "sectionSubHeading": "About Our Journey",
+    "description": "Founded in 2019, A2 Labz began as a digital agency dedicated to helping businesses establish their online presence and meet their digital needs. Through commitment, creativity, and client-focused delivery, we quickly earned a strong reputation in the industry. As our client base grew, so did our team. Within a year, we expanded our capabilities into full-scale IT and software development, enabling us to deliver powerful technology solutions that streamlined operations and accelerated business growth. Today, our portfolio includes successful projects for both local and international clients, built with precision, quality, and long-term value. With the evolution of technology, we embraced the next leap—Artificial Intelligence and Data Science. We now empower organizations to make smarter, data-driven decisions and leverage advanced AI solutions to boost efficiency, scalability, and innovation. At A2 Labz, we don’t just build products — we build partnerships. Our mission is to deliver solutions that help businesses grow, stay competitive, and transform digitally.",
+    "funFactTitle":"Our Story",
+    "funFactSub":"With happy clients around the world and a passionate, skilled team, our continued success is no coincidence — it’s the result of talent, trust, and teamwork.",
+    "whyChooseTitle": "Highly experienced team with us",
+    "whyChooseSubHeading": "Why Choose Us",
+    "whyChooseDescription": "At A2 Labz, we don’t just build products — we build partnerships. Our mission is to deliver solutions that help businesses grow, stay competitive, and transform digitally.",
+    "whyBullet1": "Proven track record with satisfied clients from around the world",
+    "whyBullet2": "Dedicated and talented team committed to excellence",
+    "whyBullet3": "Future-ready solutions powered by AI, automation, and modern technologies",
+    "whyBullet4": "Transparent communication and a smooth, collaborative workflow",
+    "whyBullet5": "Quality first approach with long-term support and reliability",
+    "ctaTitle":"Let’s disscus, make <br />something <i>cool</i> together",
+    "ctaBtnText":"Apply For Meeting",
+    "faqTitle": "FAQ Category",
+    "list1": "Service related",
+    "list2": "Support",
+    "list3": "Project Delivery",
+    "list4": "Timeline",
+    "question1":"What services does A2 Labz provide?",
+    "question2":"How do you start a new project with a client?",
+    "question3":"Do you provide post-launch support and maintenance?",
+    "question4":"How long does it take to complete a software or web project?",
+    "question5":"Can you work with international clients and remote teams?",
+    "answer1":"We offer end-to-end digital solutions including custom software development, mobile apps, AI & Data Science solutions, E-Commerce platforms, UX/UI design, SEO, branding, and cloud integrations. Our team delivers tailored solutions based on your business goals.",
+    "answer2":"We begin with a detailed consultation to understand your requirements, goals, and expectations. After analyzing your needs, we present a project plan with timeline, cost, and milestones. Once approved, our team begins the design and development process with regular updates.",
+    "answer3":"Yes. We provide continuous support, updates, bug fixes, performance optimization, and security maintenance to ensure your product remains reliable and scalable. Support packages can be customized based on your needs.",
+    "answer4":"Timelines vary depending on project size and complexity. A simple website may take 2–4 weeks, while custom software or AI solutions may require 1–4 months. We provide a clear timeline after understanding your requirements and stick to milestones with transparent communication.",
+    "answer5":"Absolutely. We have successfully delivered projects for clients across multiple countries. We use modern collaboration tools, provide weekly demos, and maintain clear communication to ensure smooth progress regardless of time zones.",
+    "founder1Message":"A2 Labz was built on a passion for innovation. We strive to transform ideas into powerful digital experiences that help businesses grow, compete, and lead confidently.",
+    "founder2Message":"we empower businesses with innovative digital solutions that accelerate growth. Our mission is simple deliver excellence, inspire progress, and create lasting impact through technology."
+  },
+
+
+  "contact": {
+    "title":"Do you have a project <br/>in your mind?",
+    "subtitle":"Getting Touch",
+    "name":"Full Name",
+    "email":"Email",
+    "project":"Project Type",
+    "mobile":"Mobile",
+    "description":"Description",
+    "smtBtn":"Send Message"
+  },
+
+  "portfolio": {
+    "title":"Some recent work",
+    "subTitle":"Our Portfolio",
+    "cat1":"Web Application",
+    "cat2":"Mobile Apps",
+    "cat3":"Logo Design",
+    "all":"All",
+    "load":"Load More"
+  }
+
+
+}
