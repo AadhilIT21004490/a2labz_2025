@@ -5,8 +5,6 @@ import Link from 'next/link';
 import DropDown from './DropDown';
 import ContactInfoWidget from '../Widget/ContactInfoWidget';
 import Newsletter from '../Widget/Newsletter';
-import SocialWidget from '../Widget/SocialWidget';
-import LanguageSwitcher from '../LangSwitch';
 
 export default function Header({ variant }) {
   const [isSticky, setIsSticky] = useState(false);
