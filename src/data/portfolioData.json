@@ -194,5 +194,19 @@
     "href": "/portfolio/gluco-guide",
     "src": "/images/port/gluco.jpg",
     "category": "Mobile Application"
+  },
+  {
+    "id": 15,
+    "title": "ACL Academy Website",
+    "subtitle": "See Details",
+    "descrption": "A modern educational website built for ACL Academy to manage academic intakes and showcase various courses offered by the institute, improving communication and student engagement.",
+    "status": "Completed",
+    "Client": "ACL Academy",
+    "slug": "acl-academy-website",
+    "Location": "Sri Lanka",
+    "lands": "/images/port/acl_academy.jpg",
+    "href": "/portfolio/acl-academy-website",
+    "src": "/images/port/acl_academy.jpg",
+    "category": "Web Application"
   }
 ]

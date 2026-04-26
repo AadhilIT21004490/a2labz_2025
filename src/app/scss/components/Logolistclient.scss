@@ -1,0 +1,107 @@
+// LogoListClient.module.scss
+
+// ── Variables ────────────────────────────────────────────────
+$marquee-duration:    28s;
+$logo-max-width:      140px;
+$logo-height:         60px;
+$item-gap:            2.5rem;
+$fade-width:          80px;
+$logo-opacity-rest:   0.65;
+$transition-speed:    0.25s;
+
+// ── Wrapper ──────────────────────────────────────────────────
+.wrapper {
+  overflow: hidden;
+  position: relative;
+
+  // Edge fade masks
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    z-index: 2;
+    width: $fade-width;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  &::before {
+    left: 0;
+    background: linear-gradient(to right, var(--bg, #fff), transparent);
+  }
+
+  &::after {
+    right: 0;
+    background: linear-gradient(to left, var(--bg, #fff), transparent);
+  }
+}
+
+// ── Scrolling track ──────────────────────────────────────────
+.track {
+  overflow: hidden;
+  position: relative;
+}
+
+// ── Logo list ────────────────────────────────────────────────
+.list {
+  display: flex;
+  align-items: center;
+  gap: $item-gap;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  // GPU-accelerated — no JS, no repaints
+  animation: marquee $marquee-duration linear infinite;
+  will-change: transform;
+
+  &:hover {
+    animation-play-state: paused;
+  }
+}
+
+// ── Individual item ──────────────────────────────────────────
+.item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// ── Logo image ───────────────────────────────────────────────
+.logo {
+  object-fit: contain;
+  max-width: $logo-max-width;
+  height: $logo-height;
+  width: auto;
+  opacity: $logo-opacity-rest;
+  filter: grayscale(1);
+  user-select: none;
+  transition:
+    opacity  $transition-speed ease,
+    filter   $transition-speed ease;
+
+  &:hover {
+    opacity: 1;
+    filter: grayscale(0);
+  }
+}
+
+// ── Keyframes ────────────────────────────────────────────────
+// -50% because the list is doubled; half = one full set of logos
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+// ── Accessibility ────────────────────────────────────────────
+@media (prefers-reduced-motion: reduce) {
+  .list {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
+}

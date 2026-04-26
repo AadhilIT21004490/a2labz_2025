@@ -1,25 +1,89 @@
-.cs-partner_logo_wrap {
-  display: flex;
-  justify-content: space-between;
-  margin: 0 -15px;
-}
-.cs-partner_logo {
-  padding: 15px;
-}
-@media screen and (max-width: 575px) {
-  .cs-partner_logo_wrap {
-    margin: 0 -10px;
-  }
-}
-.partner-logo-img {
-  max-height: 80px;      /* control logo height */
-  width: auto;
-  object-fit: contain;
-  filter: grayscale(100%);
-  transition: opacity 0.3s ease, filter 0.1s ease;
+/* LogoListClient.module.css */
+
+.wrapper {
+  overflow: hidden;
 }
 
-.partner-logo-img:hover {
-  filter: grayscale(0%);
+/* Fade edges for a polished look */
+.wrapper::before,
+.wrapper::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  z-index: 2;
+  width: 80px;
+  height: 100%;
+  pointer-events: none;
+}
+.wrapper::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg, #fff), transparent);
+}
+.wrapper::after {
+  right: 0;
+  background: linear-gradient(to left, var(--bg, #fff), transparent);
+}
+
+/* Scrolling track */
+.track {
+  overflow: hidden;
+  position: relative;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+  width: max-content;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  /* GPU-accelerated marquee — no JS, no repaints */
+  animation: marquee 28s linear infinite;
+  will-change: transform;
+}
+
+/* Pause on hover for accessibility / UX */
+.list:hover {
+  animation-play-state: paused;
+}
+
+.item {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.logo {
+  object-fit: contain;
+  max-width: 140px;
+  height: 60px;
+  width: auto;
+  opacity: 0.65;
+  filter: grayscale(1);
+  transition: opacity 0.25s ease, filter 0.25s ease;
+  user-select: none;
+}
+
+.logo:hover {
   opacity: 1;
+  filter: grayscale(0);
+}
+
+@keyframes marquee {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+  /* -50% because the list is doubled, so half = one full set of logos */
+}
+
+/* Respect reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+  .list {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+  }
 }

@@ -49,7 +49,7 @@ const funfaceData = [
 ];
 
 
-const allowedIds = [1, 2, 3, 14];
+const allowedIds = [1, 2, 3, 14, 15];
 
 const filteredPortfolio = portfolioData
   .filter(item => allowedIds.includes(item.id)) // keep only specific IDs
