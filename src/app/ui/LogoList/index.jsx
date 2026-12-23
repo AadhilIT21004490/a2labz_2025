@@ -1,51 +1,52 @@
-"use client";
-import React from "react";
-import Div from "../Div";
-import { Swiper, SwiperSlide } from "swiper/react";
-import SwiperCore, { Autoplay } from "swiper";
+import React from 'react';
+import Div from '../Div';
 
-import "swiper/css";
-
-SwiperCore.use([Autoplay]);
-
-const partnerLogos = [
-  { src: '/images/clients/vantek.png', alt: 'Partner' },
-  { src: '/images/clients/ips.png', alt: 'Partner' },
-  { src: '/images/clients/acl.png', alt: 'Partner' },
-  { src: '/images/clients/aiva.png', alt: 'Partner' },
-  { src: '/images/clients/crest.png', alt: 'Partner' },
-  { src: '/images/clients/al-thario.png', alt: 'Partner' },
-  { src: '/images/clients/lords.png', alt: 'Partner' },
-  { src: '/images/clients/awa.png', alt: 'Partner' },
-  { src: '/images/clients/wh.png', alt: 'Partner' },
-  { src: '/images/clients/iblack.png', alt: 'Partner' },
+// Trimmed, web-sized copies of the originals in /images/clients
+const clientLogos = [
+  { file: 'vantek', name: 'Vantek', width: 440, height: 101 },
+  { file: 'acl', name: 'ACL Academy', width: 229, height: 220 },
+  { file: 'crest', name: 'Crestpoint', width: 319, height: 220 },
+  { file: 'aiva', name: 'Aiva Kitchen', width: 214, height: 220 },
+  { file: 'iblack', name: 'iBlack', width: 440, height: 183 },
+  { file: 'ips', name: 'Integrated Project Solutions', width: 440, height: 124 },
+  { file: 'al-thario', name: 'Al Thario Technologies', width: 227, height: 220 },
+  { file: 'awa', name: 'AWA Industries', width: 421, height: 220 },
+  { file: 'lords', name: 'Lords', width: 164, height: 220 },
+  { file: 'wh', name: 'Wood of Haven', width: 364, height: 220 },
 ];
 
-export default function LogoListClient() {
+const half = Math.ceil(clientLogos.length / 2);
+const rows = [clientLogos.slice(0, half), clientLogos.slice(half)];
+
+// Give wide and tall logos the same area so none looks bigger than the others
+const displayWidth = ({ width, height }) => {
+  const ratio = width / height;
+  return Math.round(Math.min(Math.sqrt(8800 * ratio), 92 * ratio));
+};
+
+export default function LogoList() {
   return (
-    <Div className="cs-partner_logo_wrap py-5">
-      <Swiper
-        slidesPerView={4}
-        spaceBetween={30}
-        loop={true}
-        autoplay={{
-          delay: 1000,
-          disableOnInteraction: false,
-        }}
-        breakpoints={{
-          320: { slidesPerView: 2, spaceBetween: 20 },
-          640: { slidesPerView: 4, spaceBetween: 25 },
-          1024: { slidesPerView: 5, spaceBetween: 30 },
-        }}
-      >
-        {partnerLogos.map((logo, i) => (
-          <SwiperSlide key={i}>
-            <div className="d-flex justify-content-center align-items-center">
-              <img src={logo.src} alt={logo.alt} className="partner-logo-img" />
-            </div>
-          </SwiperSlide>
-        ))}
-      </Swiper>
+    <Div className="cs-logo_showcase">
+      {rows.map((logos, row) => (
+        <Div className="cs-logo_row" key={row}>
+          {/* The second copy makes the loop seamless */}
+          {[false, true].map(isCopy => (
+            <ul className="cs-logo_group" aria-hidden={isCopy} key={String(isCopy)}>
+              {logos.map(logo => (
+                <li className="cs-logo_card" key={logo.file}>
+                  <img
+                    src={`/images/clients/web/${logo.file}.webp`}
+                    alt={isCopy ? '' : logo.name}
+                    width={logo.width}
+                    height={logo.height}
+                    style={{ '--logo-width': `${displayWidth(logo)}px` }}
+                  />
+                </li>
+              ))}
+            </ul>
+          ))}
+        </Div>
+      ))}
     </Div>
   );
 }

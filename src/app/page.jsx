@@ -3,7 +3,7 @@ import Cta from '@/app/ui/Cta';
 import Div from '@/app/ui/Div';
 import FunFact from '@/app/ui/FunFact';
 import Hero from '@/app/ui/Hero';
-// import LogoList from '@/app/ui/LogoList';
+import LogoList from '@/app/ui/LogoList';
 import MovingText from '@/app/ui/MovingText';
 import SectionHeading from '@/app/ui/SectionHeading';
 import PortfolioSlider from '@/app/ui/Slider/PortfolioSlider';
@@ -11,11 +11,6 @@ import TestimonialSlider from '@/app/ui/Slider/TestimonialSlider';
 import Spacing from '@/app/ui/Spacing';
 import Card from './ui/Card';
 import portfolioData from "@/data/portfolioData.json";
-import dynamic from "next/dynamic";
-
-const LogoList = dynamic(() => import("@/app/ui/LogoList"), {
-  ssr: false,
-});
 
 // Hero Social Links
 const heroSocialLinks = [
