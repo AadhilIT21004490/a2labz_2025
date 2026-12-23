@@ -1,0 +1,12 @@
+[
+  {
+    "name": "LinkedIn",
+    "icon": "fa6-brands:linkedin-in",
+    "href": "https://www.linkedin.com/company/a2-labz/"
+  },
+  {
+    "name": "Instagram",
+    "icon": "fa6-brands:instagram",
+    "href": "https://www.instagram.com/a2labz"
+  }
+]

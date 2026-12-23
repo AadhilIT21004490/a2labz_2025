@@ -17,52 +17,6 @@
     width: 56%;
   }
 }
-.cs-slider.cs-style3 {
-  width: 140%;
-  margin-left: -20%;
-  .cs-portfolio.cs-style1 {
-    padding: 50px 0;
-    transition: all 0.4s ease;
-    .cs-portfolio_info_bg {
-      left: -20px;
-      top: 20px;
-      opacity: 0;
-      transition: all 0.4s ease;
-    }
-    .cs-portfolio_title {
-      opacity: 0;
-      left: 20px;
-      transition: all 0.5s ease;
-    }
-    .cs-portfolio_subtitle {
-      opacity: 0;
-      left: 20px;
-      transition: all 0.5s ease;
-    }
-  }
-  .slick-center {
-    .cs-portfolio.cs-style1 {
-      padding: 0;
-      .cs-portfolio_info_bg {
-        left: 0px;
-        top: 0px;
-        opacity: 1;
-        transition-delay: 0.4s;
-      }
-      .cs-portfolio_title {
-        left: 0px;
-        opacity: 1;
-        transition-delay: 0.5s;
-      }
-      .cs-portfolio_subtitle {
-        left: 0px;
-        opacity: 1;
-        transition-delay: 0.6s;
-      }
-    }
-  }
-}
-
 .slick-slide > div {
   display: flex;
   flex-direction: column;
@@ -486,10 +440,6 @@
   .cs-arrow_style2 .slick-arrow {
     top: -175px;
   }
-  .cs-slider.cs-style3 {
-    width: 160%;
-    margin-left: -30%;
-  }
 }
 @media screen and (max-width: 1199px) {
   .cs-gap-50 {
@@ -610,18 +560,9 @@
   .slick-dots {
     margin: 40px 0 0;
   }
-  .cs-slider.cs-style3 {
-    width: 180%;
-    margin-left: -40%;
-  }
 }
 
 @media screen and (max-width: 767px) {
-  .cs-slider.cs-style3 {
-    width: 100%;
-    margin-left: 0%;
-    padding: 0 12px;
-  }
 }
 @media screen and (max-width: 575px) {
   .cs-hide_mobile {

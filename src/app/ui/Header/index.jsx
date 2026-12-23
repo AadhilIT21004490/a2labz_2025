@@ -34,7 +34,7 @@ export default function Header({ variant }) {
             <Div className="cs-main_header_in">
               <Div className="cs-main_header_left">
                 <Link className="cs-site_branding" href="/">
-                  <img src="/images/a2lg.png" alt="Logo" />
+                  <img src="/images/a2lg.webp" alt="A2 Labz" width={209} height={45} />
                 </Link>
               </Div>
               <Div className="cs-main_header_center">
@@ -441,7 +441,7 @@ export default function Header({ variant }) {
         <Div className="cs-side_header_in">
           <Div className="cs-side_header_shape" />
           <Link className="cs-site_branding" href="/">
-            <img src="/images/a2lg_footer.png" alt="Logo" />
+            <img src="/images/a2lg_footer.webp" alt="A2 Labz" width={183} height={45} />
           </Link>
           <Div className="cs-side_header_box">
             <h2 className="cs-side_header_heading">

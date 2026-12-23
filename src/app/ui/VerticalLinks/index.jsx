@@ -15,7 +15,9 @@ export default function VerticalLinks({ title, data, variant }) {
         <ul className="cs-hero_social_links">
           {data.map((item, index) => (
             <li key={index}>
-              <a href={item.links}>{t(item.name)}</a>
+              <a href={item.href} target="_blank" rel="noopener noreferrer">
+                {t(item.name)}
+              </a>
             </li>
           ))}
         </ul>

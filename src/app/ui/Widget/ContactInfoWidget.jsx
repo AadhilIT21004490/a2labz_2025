@@ -16,21 +16,18 @@ export default function ContactInfoWidget({withIcon, title}) {
           {withIcon?<span className='cs-accent_color'><Icon icon="mdi:envelope" /></span>:''}
           contact.a2labz@gmail.com
         </li>
-        <span style={{ color: "white" }}><strong>Sri Lanka</strong></span>
-        <img className='m-1' src='/images/lk.png' alt='sri lanka' width={30} />
-        
+        <li className="cs-contact_country">
+          <strong>Sri Lanka</strong>
+          <img src="/images/lk.webp" alt="" width={30} height={15} />
+        </li>
         <li>
           {withIcon?<span className='cs-accent_color'><Icon icon="mdi:map-marker" /></span>:''}
           166/16, Elvitigala Mw <br/>Colombo - 8, Sri Lanka
         </li>
-        <span style={{ color: "white" }}><strong>Saudi Arabia </strong></span> 
-          {/* <Image
-            src="/profile.png"
-            width={500}
-            height={500}
-            alt="saudi"
-          /> */}
-          <img src='/images/ksa.png' alt='saudi arabia' width={30} />
+        <li className="cs-contact_country">
+          <strong>Saudi Arabia</strong>
+          <img src="/images/ksa.webp" alt="" width={30} height={20} />
+        </li>
         <li>
           {withIcon?<span className='cs-accent_color'><Icon icon="mdi:map-marker" /></span>:''}
           RRDE3390,7853,Al Aarid<br/>Riyadh - 13335, Saudi Arabia

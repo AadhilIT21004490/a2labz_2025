@@ -2,6 +2,7 @@ import { cookies } from 'next/headers';
 import Header from '@/app/ui/Header';
 import CustomCursor from '@/app/ui/CustomCursor';
 import Footer from '@/app/ui/Footer';
+import { describe } from '@/app/seo';
 import { LanguageProvider } from '@/app/i18n';
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -25,6 +26,9 @@ const cairo = Cairo({
   preload: false,
 });
 
+// Pages without their own description use this one
+export const generateMetadata = () => describe('/');
+
 export default function RootLayout({ children }) {
   const lang = cookies().get('lang')?.value === 'ar' ? 'ar' : 'en';
 
@@ -43,7 +47,7 @@ export default function RootLayout({ children }) {
         <LanguageProvider initialLang={lang}>
           <Header />
           <CustomCursor />
-          {children}
+          <main>{children}</main>
           <Footer />
         </LanguageProvider>
       </body>

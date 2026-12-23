@@ -1,0 +1,55 @@
+@mixin glass($tint, $blur) {
+  background: $tint;
+  backdrop-filter: blur($blur) saturate(160%);
+  -webkit-backdrop-filter: blur($blur) saturate(160%);
+  border: 1px solid rgba($white, 0.16);
+}
+
+// Soft coloured light for the glass to blur
+.cs-glow_backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: linear-gradient(transparent, #000 30%, #000 65%, transparent);
+  -webkit-mask-image: linear-gradient(transparent, #000 30%, #000 65%, transparent);
+  span {
+    position: absolute;
+    top: 0;
+    left: 8%;
+    width: 520px;
+    height: 520px;
+    border-radius: 50%;
+    background: $accent;
+    filter: blur(110px);
+    opacity: 0.5;
+    animation: glow-drift 16s ease-in-out infinite alternate;
+    &:nth-child(2) {
+      top: 120px;
+      left: 58%;
+      background: #5b2be0;
+      animation-duration: 20s;
+      animation-direction: alternate-reverse;
+    }
+    &:nth-child(3) {
+      top: 260px;
+      left: 32%;
+      background: #0f7f8c;
+      opacity: 0.35;
+      animation-duration: 24s;
+    }
+    @media (max-width: 767px) {
+      width: 300px;
+      height: 300px;
+      filter: blur(80px);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+}
+@keyframes glow-drift {
+  to {
+    transform: translate(60px, 50px) scale(1.12);
+  }
+}

@@ -1,0 +1,153 @@
+.cs-services {
+  position: relative;
+  padding: 60px 0 100px;
+  .cs-glow_backdrop span {
+    left: 34%;
+    &:nth-child(2) {
+      top: 38%;
+      left: 66%;
+    }
+    &:nth-child(3) {
+      top: 55%;
+      left: 24%;
+    }
+  }
+}
+.cs-services_in {
+  position: relative;
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 60px;
+}
+.cs-services_heading {
+  position: sticky;
+  top: 140px;
+  align-self: start;
+}
+.cs-services_grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.cs-service_card {
+  @include glass(rgba($white, 0.07), 24px);
+  position: relative;
+  display: block;
+  padding: 12px;
+  border-radius: 26px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba($white, 0.22);
+  transition: transform 0.4s ease, border-color 0.4s ease;
+  // Stagger the second column; `top` leaves `transform` free for hover
+  &:nth-child(even) {
+    top: 48px;
+  }
+  &:hover {
+    transform: translateY(-8px);
+    border-color: rgba($white, 0.4);
+    .cs-service_media img {
+      transform: scale(1.06);
+    }
+    .cs-service_title svg {
+      color: $accent;
+    }
+    .cs-service_icon {
+      background: $accent;
+    }
+  }
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+  }
+}
+.cs-service_media {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 1 / 0.98;
+  border-radius: 16px;
+  img {
+    object-fit: cover;
+    transition: transform 0.8s ease;
+  }
+}
+.cs-service_icon {
+  @include glass(rgba(14, 14, 20, 0.45), 14px);
+  position: absolute;
+  top: 26px;
+  inset-inline-start: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  color: $white;
+  font-size: 22px;
+  transition: background-color 0.4s ease;
+}
+.cs-service_panel {
+  // Dark enough to keep white text readable over bright photos
+  @include glass(rgba(14, 14, 20, 0.6), 18px);
+  position: absolute;
+  inset: auto 26px 26px;
+  display: block;
+  padding: 16px 18px;
+  border-radius: 16px;
+}
+.cs-service_title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 4px;
+  color: $white;
+  font-family: var(--primary-font), sans-serif;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35em;
+  svg {
+    flex: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+  }
+}
+.cs-service_text {
+  display: block;
+  color: rgba($white, 0.82);
+  font-size: 14px;
+  line-height: 1.55em;
+}
+[dir='rtl'] .cs-service_title svg {
+  transform: scaleX(-1);
+}
+
+@media (max-width: 1199px) {
+  .cs-services_in {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+  .cs-services_heading {
+    position: static;
+  }
+}
+@media (max-width: 575px) {
+  .cs-services {
+    padding: 30px 0 40px;
+  }
+  .cs-services_grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .cs-service_card:nth-child(even) {
+    top: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-service_card,
+  .cs-service_media img {
+    transition: none;
+  }
+}
+[dir='rtl'] .cs-services .cs-glow_backdrop {
+  transform: scaleX(-1);
+}

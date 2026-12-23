@@ -30,6 +30,13 @@
     }
   }
 }
+.cs-menu_widget.cs-style1 li.cs-contact_country {
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  color: $white;
+}
+
 .cs-menu_widget.cs-style2 {
   display: flex;
   flex-wrap: wrap;

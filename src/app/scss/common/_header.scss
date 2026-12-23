@@ -301,7 +301,8 @@
 .cs-site_branding {
   display: inline-block;
   img {
-    max-height: 45px;
+    width: auto;
+    height: 45px;
   }
 }
 
@@ -739,7 +740,7 @@
     margin-right: 0;
   }
   .cs-site_branding img {
-    max-height: 32px;
+    height: 32px;
   }
   .cs-site_header.cs-style1 .cs-btn {
     span {

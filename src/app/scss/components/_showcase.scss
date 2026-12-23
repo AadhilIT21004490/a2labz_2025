@@ -1,0 +1,234 @@
+.cs-showcase {
+  --direction: 1;
+  position: relative;
+  overflow: hidden;
+  padding: 40px 0 10px;
+}
+
+.cs-showcase_stage {
+  position: relative;
+  display: grid;
+  justify-items: center;
+  perspective: 1600px;
+  touch-action: pan-y;
+  user-select: none;
+}
+.cs-showcase_card {
+  @include glass(rgba($white, 0.07), 24px);
+  grid-area: 1 / 1;
+  position: relative;
+  display: block;
+  width: min(940px, 72vw);
+  padding: 14px;
+  border-radius: 28px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba($white, 0.22);
+  z-index: calc(10 - var(--distance));
+  opacity: 0.55;
+  transform: translateX(calc(var(--offset) * var(--direction) * 62%))
+    rotateY(calc(var(--offset) * var(--direction) * -22deg)) scale(0.8);
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.5s ease;
+  &.active {
+    opacity: 1;
+    transform: none;
+  }
+  &[data-hidden='true'] {
+    opacity: 0;
+    pointer-events: none;
+  }
+  &:focus-visible {
+    outline: 2px solid $accent;
+    outline-offset: 4px;
+  }
+}
+.cs-showcase_media {
+  position: relative;
+  display: block;
+  aspect-ratio: 15 / 8;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #101010;
+  img {
+    object-fit: cover;
+    transition: transform 0.8s ease;
+  }
+}
+.cs-showcase_card.active:hover .cs-showcase_media img {
+  transform: scale(1.03);
+}
+.cs-showcase_panel {
+  // Dark enough to keep white text readable over bright screenshots
+  @include glass(rgba(14, 14, 20, 0.62), 18px);
+  position: absolute;
+  inset: auto 34px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 20px 24px;
+  border-radius: 18px;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.4s ease, transform 0.5s ease;
+}
+.cs-showcase_card.active .cs-showcase_panel {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.25s;
+}
+.cs-showcase_info {
+  display: block;
+  min-width: 0;
+}
+.cs-showcase_tag {
+  display: inline-block;
+  padding: 2px 12px;
+  margin-bottom: 8px;
+  border: 1px solid rgba($white, 0.22);
+  border-radius: 50px;
+  background: rgba($white, 0.1);
+  color: $white;
+  font-size: 12px;
+  font-weight: 600;
+}
+.cs-showcase_title {
+  display: block;
+  margin-bottom: 4px;
+  color: $white;
+  font-family: var(--primary-font), sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.35em;
+}
+.cs-showcase_text {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  color: rgba($white, 0.82);
+  font-size: 14px;
+  line-height: 1.6em;
+}
+.cs-showcase_open {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: $accent;
+  color: $white;
+  font-size: 20px;
+  transition: transform 0.3s ease;
+}
+.cs-showcase_card:hover .cs-showcase_open {
+  transform: scale(1.1);
+}
+
+.cs-showcase_controls {
+  @include glass(rgba($white, 0.08), 18px);
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  width: max-content;
+  margin: 36px auto 30px;
+  padding: 8px;
+  border-radius: 50px;
+  > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: rgba($white, 0.1);
+    color: $white;
+    font-size: 20px;
+    transition: background-color 0.3s ease;
+    &:hover,
+    &:focus-visible {
+      background: $accent;
+    }
+  }
+}
+.cs-showcase_dots {
+  display: flex;
+  align-items: center;
+  button {
+    // The padding gives small dots a comfortable tap area
+    padding: 10px 4px;
+    border: 0;
+    background: none;
+    &::before {
+      content: '';
+      display: block;
+      width: 8px;
+      height: 8px;
+      border-radius: 8px;
+      background: rgba($white, 0.4);
+      transition: width 0.4s ease, background-color 0.4s ease;
+    }
+    &.active::before {
+      width: 28px;
+      background: $accent;
+    }
+  }
+}
+
+[dir='rtl'] {
+  .cs-showcase {
+    --direction: -1;
+  }
+  .cs-showcase_controls > button svg,
+  .cs-showcase_open svg {
+    transform: scaleX(-1);
+  }
+}
+
+@media (max-width: 767px) {
+  .cs-showcase {
+    padding-top: 20px;
+  }
+  .cs-showcase_card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 86vw;
+    padding: 10px;
+    border-radius: 22px;
+  }
+  .cs-showcase_media {
+    border-radius: 14px;
+  }
+  .cs-showcase_panel {
+    position: static;
+    flex: 1;
+    align-items: flex-end;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 14px;
+  }
+  .cs-showcase_info {
+    align-self: flex-start;
+  }
+  .cs-showcase_title {
+    font-size: 19px;
+  }
+  .cs-showcase_text {
+    -webkit-line-clamp: 3;
+  }
+  .cs-showcase_open {
+    width: 42px;
+    height: 42px;
+    font-size: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-showcase_card,
+  .cs-showcase_panel {
+    transition: none;
+  }
+}

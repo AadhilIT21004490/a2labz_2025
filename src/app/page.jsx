@@ -6,23 +6,13 @@ import Hero from '@/app/ui/Hero';
 import LogoList from '@/app/ui/LogoList';
 import MovingText from '@/app/ui/MovingText';
 import SectionHeading from '@/app/ui/SectionHeading';
-import PortfolioSlider from '@/app/ui/Slider/PortfolioSlider';
+import PortfolioShowcase from '@/app/ui/PortfolioShowcase';
+import ServiceShowcase from '@/app/ui/ServiceShowcase';
 import TestimonialSlider from '@/app/ui/Slider/TestimonialSlider';
 import Spacing from '@/app/ui/Spacing';
-import Card from './ui/Card';
 import portfolioData from "@/data/portfolioData.json";
+import socialLinks from "@/data/socialLinks.json";
 
-// Hero Social Links
-const heroSocialLinks = [
-  {
-    name: 'LinkedIn',
-    links: '/',
-  },
-  {
-    name: 'Instagram',
-    links: '/',
-  },
-];
 // FunFact Data
 const funfaceData = [
   {
@@ -50,7 +40,7 @@ const filteredPortfolio = portfolioData
   .filter(item => allowedIds.includes(item.id)) // keep only specific IDs
   .map(item => ({
     title: item.title,
-    subtitle: item.subtitle,
+    description: item.descrption,
     href: item.href,
     src: item.lands,
     slug: item.slug,
@@ -68,8 +58,8 @@ export default function Home() {
         btnLink="/contact"
         scrollDownId="#service"
         socialLinksHeading="Follow Us"
-        heroSocialLinks={heroSocialLinks}
-        bgImageUrl="/images/hero_bg.jpeg"
+        heroSocialLinks={socialLinks}
+        bgImageUrl="/images/hero_bg.webp"
       />
       {/* End Hero Section */}
 
@@ -85,70 +75,12 @@ export default function Home() {
       {/* End FunFact Section */}
 
       {/* Start Service Section */}
-      <Spacing lg="150" md="80" />
-      <Div id="service">
-        <Div className="container">
-          <Div className="row">
-            <Div className="col-xl-4">
-              <SectionHeading
-                title="Services we can help you with"
-                subtitle="What Can We Do"
-                btnText="See All Services"
-                btnLink="/service"
-              />
-              <Spacing lg="90" md="45" />
-            </Div>
-            <Div className="col-xl-8">
-              <Div className="row">
-                <Div className="col-lg-3 col-sm-6 cs-hidden_mobile"></Div>
-                <Div className="col-lg-3 col-sm-6">
-                  <Card
-                    title="E_Commerce Web App"
-                    link="/service/e-commerce"
-                    src="/images/ecom.jpg"
-                    alt="Service"
-                  />
-                  <Spacing lg="0" md="30" />
-                </Div>
-                <Div className="col-lg-3 col-sm-6 cs-hidden_mobile"></Div>
-                <Div className="col-lg-3 col-sm-6">
-                  <Card
-                    title="Ai Agents Development"
-                    link="/service/ai-agents"
-                    src="/images/mobile.jpg"
-                    alt="Service"
-                  />
-                  <Spacing lg="0" md="30" />
-                </Div>
-                <Div className="col-lg-3 col-sm-6">
-                  <Card
-                    title="Company Websites"
-                    link="/service/company-website"
-                    src="/images/company.jpg"
-                    alt="Service"
-                  />
-                  <Spacing lg="0" md="30" />
-                </Div>
-                <Div className="col-lg-3 col-sm-6 cs-hidden_mobile"></Div>
-                <Div className="col-lg-3 col-sm-6">
-                  <Card
-                    title="Data Science & Ai Solutions"
-                    link="/service/data-science-ai"
-                    src="/images/Ai.jpg"
-                    alt="Service"
-                  />
-                  <Spacing lg="0" md="30" />
-                </Div>
-                <Div className="col-lg-3 col-sm-6 cs-hidden_mobile"></Div>
-              </Div>
-            </Div>
-          </Div>
-        </Div>
-      </Div>
+      <Spacing lg="90" md="50" />
+      <ServiceShowcase />
       {/* End Service Section */}
 
       {/* Start Portfolio Section */}
-      <Spacing lg="150" md="50" />
+      <Spacing lg="90" md="50" />
       <Div>
         <Div className="container">
           <SectionHeading
@@ -156,9 +88,9 @@ export default function Home() {
             subtitle="Latest Projects"
             variant="cs-style1 text-center"
           />
-          <Spacing lg="90" md="45" />
+          <Spacing lg="40" md="20" />
         </Div>
-        <PortfolioSlider data={filteredPortfolio} />
+        <PortfolioShowcase data={filteredPortfolio} />
       </Div>
       {/* End Portfolio Section */}
 

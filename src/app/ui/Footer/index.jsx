@@ -50,8 +50,8 @@ export default function Footer({ copyrightText, logoSrc, logoAlt, text }) {
             <Div className="col-lg-3 col-sm-6">
               <Div className="cs-footer_item">
                 <TextWidget
-                  logoSrc="/images/a2lg_footer.png"
-                  logoAlt="Logo"
+                  logoSrc="/images/a2lg_footer.webp"
+                  logoAlt="A2 Labz"
                   text="Welcome to A2 Labz, We create exceptional digital products and AI solutions, partnering with startups and enterprises globally to build innovative technologies that drive results."
                 />
                 <SocialWidget />
