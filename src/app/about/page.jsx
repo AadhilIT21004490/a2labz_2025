@@ -1,4 +1,5 @@
 "use client";
+import { Translate } from '@/app/i18n';
 import Image from "next/image";
 import Cta from "@/app/ui/Cta";
 import Div from "@/app/ui/Div";
@@ -42,7 +43,7 @@ const funfaceData = [
 
 export default function AboutPage() {
   return (
-    <>
+    <Translate>
       {/* Start Page Heading Section */}
       <PageHeading
         title="Learn more about us, our values & how we build great software"
@@ -254,6 +255,6 @@ export default function AboutPage() {
         />
       </Div>
       {/* End CTA Section */}
-    </>
+    </Translate>
   );
 }

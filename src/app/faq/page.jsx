@@ -1,4 +1,5 @@
 'use client'
+import { Translate } from '@/app/i18n';
 import Accordion from "@/app/ui/Accordion";
 import Button from "@/app/ui/Button";
 import Cta from "@/app/ui/Cta";
@@ -9,7 +10,7 @@ import { Icon } from "@iconify/react";
 
 export default function FaqPage() {
   return (
-    <>
+    <Translate>
       <PageHeading
         title="Frequently Asked Questions"
         bgSrc="/images/about_hero_bg.jpeg"
@@ -83,6 +84,6 @@ export default function FaqPage() {
         />
       </Div>
       {/* End CTA Section */}
-    </>
+    </Translate>
   );
 }

@@ -1,10 +1,11 @@
 "use client";
+import { Translate } from '@/app/i18n';
 import Div from "@/app/ui/Div";
 import Spacing from "@/app/ui/Spacing";
 
 export default function PrivacyPage() {
   return (
-    <>
+    <Translate>
       <Div className="container"></Div>
       <Div className="cs-gradient_bg_1 cs-shape_wrap_6">
         <Div className="cs-shape_2"></Div>
@@ -250,7 +251,7 @@ export default function PrivacyPage() {
                     <br />
                     Email: dpo@a2labz.com
                     <br />
-                    Phone: +9665 3138 2028
+                    Phone: +966533804575
                   </p>
                 </div>
               </div>
@@ -258,6 +259,6 @@ export default function PrivacyPage() {
           </div>
         </Div>
       </Div>
-    </>
+    </Translate>
   );
 }

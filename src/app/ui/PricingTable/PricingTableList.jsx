@@ -1,3 +1,5 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react'
 import { useState } from 'react'
 import PricingTable from '.'
@@ -5,12 +7,13 @@ import Section from '../Div'
 import Spacing from '../Spacing'
 
 export default function PricingTableList() {
+  const { t } = useLanguage();
   const [tab, setTab] = useState('monthly')
   return (
     <Section className="position-relative">
       <ul className="cs-tab_links cs-style1 cs-mp0 cs-primary_font">
-        <li className={tab === 'monthly' ? "active" : ""} onClick={()=>setTab('monthly')}>Monthly</li>
-        <li className={tab === 'yearly' ? "active" : ""} onClick={()=>setTab('yearly')}>Yearly</li>
+        <li className={tab === 'monthly' ? "active" : ""} onClick={()=>setTab('monthly')}>{t('Monthly')}</li>
+        <li className={tab === 'yearly' ? "active" : ""} onClick={()=>setTab('yearly')}>{t('Yearly')}</li>
       </ul>
       <Section className="row">
         <Section className="col-lg-4">

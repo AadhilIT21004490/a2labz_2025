@@ -1,4 +1,5 @@
 "use client";
+import { Translate } from '@/app/i18n';
 import Cta from "@/app/ui/Cta";
 import Div from "@/app/ui/Div";
 import PageHeading from "@/app/ui/PageHeading";
@@ -9,7 +10,7 @@ import imgUrl from "../../../public/images/case_study_img_1.jpeg";
 
 export default function TermsPage() {
   return (
-    <>
+    <Translate>
       <Spacing lg="145" md="80" />
       <Div className="container">
         <SectionHeading
@@ -178,6 +179,6 @@ export default function TermsPage() {
         </div>
       </Div>
       
-    </>
+    </Translate>
   );
 }

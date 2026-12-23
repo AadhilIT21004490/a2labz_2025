@@ -1,8 +1,11 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react';
 import Link from 'next/link';
 import Div from '../Div';
 
 export default function Portfolio({ href, src, title, subtitle, variant }) {
+  const { t } = useLanguage();
   return (
     <Link
       href={href}
@@ -16,8 +19,8 @@ export default function Portfolio({ href, src, title, subtitle, variant }) {
         />
         <Div className="cs-portfolio_info">
           <Div className="cs-portfolio_info_bg cs-accent_bg" />
-          <h2 className="cs-portfolio_title">{title}</h2>
-          <Div className="cs-portfolio_subtitle">{subtitle}</Div>
+          <h2 className="cs-portfolio_title">{t(title)}</h2>
+          <Div className="cs-portfolio_subtitle">{t(subtitle)}</Div>
         </Div>
       </>
     </Link>

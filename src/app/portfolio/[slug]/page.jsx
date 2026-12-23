@@ -1,4 +1,5 @@
 'use client'
+import { Translate } from '@/app/i18n';
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Div from "@/app/ui/Div";
@@ -18,7 +19,7 @@ export default function PortfolioDetails({ params }) {
   const nextProject = currentIndex < portfolioData.length - 1 ? portfolioData[currentIndex + 1] : null;
 
   return (
-    <>
+    <Translate>
       <Spacing lg="150" md="80" />
       <Div className="container">
         <Image
@@ -96,7 +97,7 @@ export default function PortfolioDetails({ params }) {
       </Div>
 
       <Spacing lg="145" md="80" />
-      <Cta title="contact@a2labz.com" bgSrc="/images/cta_bg_2.jpeg" variant="rounded-0" />
-    </>
+      <Cta title="contact.a2labz@gmail.com" bgSrc="/images/cta_bg_2.jpeg" variant="rounded-0" />
+    </Translate>
   );
 }

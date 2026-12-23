@@ -1,3 +1,5 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react';
 import { useState } from 'react';
 import Div from '../Div';
@@ -31,6 +33,7 @@ const accordionData = [
 
 
 export default function Accordion() {
+  const { t } = useLanguage();
   const [selected, setSelected] = useState(0);
   const handelToggle = index => {
     if (selected === index) {
@@ -50,7 +53,7 @@ export default function Accordion() {
             className="cs-accordian_head"
             onClick={() => handelToggle(index)}
           >
-            <h2 className="cs-accordian_title">{item.question}</h2>
+            <h2 className="cs-accordian_title">{t(item.question)}</h2>
             <span className="cs-accordian_toggle cs-accent_color">
               <svg
                 width={15}
@@ -64,7 +67,7 @@ export default function Accordion() {
             </span>
           </Div>
           <Div className="cs-accordian_body">
-            <Div className="cs-accordian_body_in">{item.answer}</Div>
+            <Div className="cs-accordian_body_in">{t(item.answer)}</Div>
           </Div>
         </Div>
       ))}

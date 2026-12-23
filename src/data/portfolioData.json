@@ -1,5 +1,33 @@
 [
   {
+    "id": 16,
+    "title": "ACL Portal",
+    "subtitle": "See Details",
+    "descrption": "A Custom Learning Management System (LMS) for admin and student portal built for ACL Academy to manage course registrations, students, batches and notices, with payment tracking, refunds, expenses and a finance overview in one dashboard.",
+    "status": "Completed",
+    "Client": "ACL Academy",
+    "slug": "acl-portal",
+    "Location": "Sri Lanka",
+    "lands": "/images/port/aclPortal.jpg",
+    "href": "/portfolio/acl-portal",
+    "src": "/images/port/aclPortal.jpg",
+    "category": "Web Application"
+  },
+  {
+    "id": 17,
+    "title": "Ceylon Lueur",
+    "subtitle": "See Details",
+    "descrption": "An elegant online gemstone e-commerce web application built for Ceylon Lueur, where visitors can browse sapphires, diamonds and garnets, filter by gemstone type, cut and carat weight, and request prices.",
+    "status": "Completed",
+    "Client": "Ceylon Lueur",
+    "slug": "ceylon-lueur",
+    "Location": "Sri Lanka",
+    "lands": "/images/port/ceylon.jpg",
+    "href": "/portfolio/ceylon-lueur",
+    "src": "/images/port/ceylon.jpg",
+    "category": "Web Application"
+  },
+  {
     "id": 1,
     "title": "Vantek Pvt Ltd",
     "subtitle": "See Details",
@@ -189,7 +217,7 @@
     "status": "Completed",
     "slug": "gluco-guide",
     "Client": "GlucoGuide",
-    "Location": "United Kingdom",    
+    "Location": "United Kingdom",
     "lands": "/images/port/gluco.jpg",
     "href": "/portfolio/gluco-guide",
     "src": "/images/port/gluco.jpg",

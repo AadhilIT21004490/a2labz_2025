@@ -59,7 +59,7 @@ export default function PhotographyAgencyHome() {
   return (
     <>
       {/* Start Hero Section */}
-      <Hero2 data={heroData} phoneNumber="+044 546664" email="info@arino.com" />
+      <Hero2 data={heroData} phoneNumber="+966533804575" email="contact.a2labz@gmail.com" />
       {/* End Hero Section */}
 
       {/* Start About Section */}

@@ -1,3 +1,5 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react';
 import Div from '../Div';
 import ContactInfoWidget from '../Widget/ContactInfoWidget';
@@ -20,7 +22,7 @@ const copyrightLinks = [
 const serviceMenu = [
   {
     title: 'Custom AI Agents',
-    href: '/service/a-agents',
+    href: '/service/ai-agents',
   },
   {
     title: 'Data Science Solutions',
@@ -39,6 +41,7 @@ const serviceMenu = [
 const date = new Date().getFullYear();
 
 export default function Footer({ copyrightText, logoSrc, logoAlt, text }) {
+  const { t } = useLanguage();
   return (
     <footer className="cs-fooer">
       <Div className="cs-fooer_main">
@@ -80,7 +83,7 @@ export default function Footer({ copyrightText, logoSrc, logoAlt, text }) {
         <Div className="cs-bottom_footer">
           <Div className="cs-bottom_footer_left">
             <Div className="cs-copyright">
-              Copyright © {`${date}`} <a href='#'>A2 Labz.</a>
+              {t('Copyright')} © {`${date}`} <a href='#'>A2 Labz.</a>
             </Div>
           </Div>
           <Div className="cs-bottom_footer_right">

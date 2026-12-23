@@ -1,4 +1,5 @@
 "use client";
+import { Translate } from '@/app/i18n';
 import Cta from "@/app/ui/Cta";
 import Div from "@/app/ui/Div";
 import Portfolio from "@/app/ui/Portfolio";
@@ -37,7 +38,7 @@ export default function PortfolioPage() {
   const [itemShow, setItemShow] = useState(7);
 
   return (
-    <>
+    <Translate>
       <Spacing lg="145" md="80" />
       <Div className="container">
         <Div className="cs-portfolio_1_heading">
@@ -106,10 +107,10 @@ export default function PortfolioPage() {
       </Div>
       <Spacing lg="145" md="80" />
       <Cta
-        title="contact@a2labz.com"
+        title="contact.a2labz@gmail.com"
         bgSrc="/images/cta_bg_2.jpeg"
         variant="rounded-0"
       />
-    </>
+    </Translate>
   );
 }

@@ -1,8 +1,11 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react';
 import Link from "next/link";;
 import Div from '../Div';
 
 export default function PageHeading({ title, bgSrc, pageLinkText }) {
+  const { t } = useLanguage();
   return (
     <Div
       className="cs-page_heading cs-style1 cs-center text-center cs-bg"
@@ -10,12 +13,12 @@ export default function PageHeading({ title, bgSrc, pageLinkText }) {
     >
       <Div className="container">
         <Div className="cs-page_heading_in">
-          <h1 className="cs-page_title cs-font_50 cs-white_color">{title}</h1>
+          <h1 className="cs-page_title cs-font_50 cs-white_color">{t(title)}</h1>
           <ol className="breadcrumb text-uppercase">
             <li className="breadcrumb-item">
-              <Link href="/">Home</Link>
+              <Link href="/">{t('Home')}</Link>
             </li>
-            <li className="breadcrumb-item active">{pageLinkText}</li>
+            <li className="breadcrumb-item active">{t(pageLinkText)}</li>
           </ol>
         </Div>
       </Div>

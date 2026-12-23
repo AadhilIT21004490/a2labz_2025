@@ -148,8 +148,8 @@ export default function DigitalAgencyHome() {
         scrollDownId="#service"
         socialLinksHeading="Follow Us"
         heroSocialLinks={heroSocialLinks}
-        phoneNumber="+044 546664"
-        email="info@arino.com"
+        phoneNumber="+966533804575"
+        email="contact.a2labz@gmail.com"
       />
       {/* End Hero Section */}
 

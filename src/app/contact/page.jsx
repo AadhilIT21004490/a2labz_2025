@@ -1,4 +1,5 @@
 'use client'
+import { Translate } from '@/app/i18n';
 import Div from "@/app/ui/Div";
 import PageHeading from "@/app/ui/PageHeading";
 import SectionHeading from "@/app/ui/SectionHeading";
@@ -59,7 +60,7 @@ export default function ContactPage() {
   };
 
   return (
-    <>
+    <Translate>
       {/* <PageHeading
         title="Contact Us"
         bgSrc="/images/contact_hero_bg.jpeg"
@@ -135,6 +136,6 @@ export default function ContactPage() {
         </div>
       </Div>
 
-    </>
+    </Translate>
   );
 }

@@ -1,10 +1,12 @@
 'use client';
+import { Translate } from '@/app/i18n';
 import { useEffect, useState } from 'react';
 import Div from '../Div';
 import Link from 'next/link';
 import DropDown from './DropDown';
 import ContactInfoWidget from '../Widget/ContactInfoWidget';
 import Newsletter from '../Widget/Newsletter';
+import LanguageSwitcher from '../LanguageSwitcher';
 
 export default function Header({ variant }) {
   const [isSticky, setIsSticky] = useState(false);
@@ -21,7 +23,7 @@ export default function Header({ variant }) {
   }, []);
 
   return (
-    <>
+    <Translate>
       <header
         className={`cs-site_header cs-style1 text-uppercase ${
           variant ? variant : ""
@@ -399,13 +401,11 @@ export default function Header({ variant }) {
                     <span></span>
                   </span>
 
-                  {/* <div className='mx-5 d-flex justify-content-end justify-content-lg-start'>
-                    <LanguageSwitcher/>
-                  </div> */}
                 
                 </Div>
               </Div>
               <Div className="cs-main_header_right">
+                <LanguageSwitcher />
                 <Div className="cs-toolbox">
                   <span
                     className="cs-icon_btn"
@@ -463,6 +463,6 @@ export default function Header({ variant }) {
           </Div> */}
         </Div>
       </Div>
-    </>
+    </Translate>
   );
 }

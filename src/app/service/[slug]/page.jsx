@@ -1,4 +1,5 @@
 'use client'
+import { Translate } from '@/app/i18n';
 import { notFound } from "next/navigation";
 import Accordion from "@/app/ui/Accordion";
 import servicesData from "@/data/services.json";
@@ -34,7 +35,7 @@ export default function ServiceDetailsPage() {
   const secondCol = features.slice(Math.ceil(features.length / 2));
 
   return (
-    <>
+    <Translate>
       <PageHeading title={title} bgSrc={bgSrc} pageLinkText={title} />
       <Spacing lg='145' md='80' />
       <Div className="container">
@@ -152,6 +153,6 @@ export default function ServiceDetailsPage() {
           bgSrc="/images/cta_bg.jpeg"
         />
       </Div>
-    </>
+    </Translate>
   );
 }

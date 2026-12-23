@@ -1,9 +1,11 @@
 "use client";
+import { useLanguage } from '@/app/i18n';
 import Image from "next/image";
 import React from "react";
 
 
 export default function FoundersMessage() {
+  const { t } = useLanguage();
   const testimonials = [
     {
       companyLogo: "/images/a2lg clr.png",
@@ -55,12 +57,12 @@ export default function FoundersMessage() {
         </div>
 
         <p className="text-muted mb-4" style={{ fontSize: "15px" }}>
-          {item.message}
+          {t(item.message)}
         </p>
 
         <div>
           <a href={item.url}><h5 className="fw-bold mb-1 text-black">{item.name}</h5></a>
-          <p className="text-danger mb-0">{item.position}</p>
+          <p className="text-danger mb-0">{t(item.position)}</p>
         </div>
       </div>
 

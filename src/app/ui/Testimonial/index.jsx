@@ -1,3 +1,5 @@
+'use client';
+import { useLanguage } from '@/app/i18n';
 import React from 'react';
 import { Icon } from '@iconify/react';
 import Div from '../Div';
@@ -8,12 +10,13 @@ export default function Testimonial({
   avatarDesignation,
   ratings,
 }) {
+  const { t } = useLanguage();
   return (
     <Div className="cs-testimonial cs-style1">
       <Div className="cs-testimonial_quote">
         <Icon icon="fa:quote-left" />
       </Div>
-      <Div className="cs-testimonial_text">{testimonialText}</Div>
+      <Div className="cs-testimonial_text">{t(testimonialText)}</Div>
       <Div className="cs-rating">
         <Div
           className="cs-rating_bg"
@@ -29,7 +32,7 @@ export default function Testimonial({
       </Div>
       <h2 className="cs-testimonial_avatar_name">{avatarName}</h2>
       <Div className="cs-testimonial_avatar_designation text-uppercase">
-        {avatarDesignation}
+        {t(avatarDesignation)}
       </Div>
     </Div>
   );

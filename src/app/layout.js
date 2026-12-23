@@ -1,11 +1,12 @@
-'use client';
+import { cookies } from 'next/headers';
 import Header from '@/app/ui/Header';
 import CustomCursor from '@/app/ui/CustomCursor';
 import Footer from '@/app/ui/Footer';
+import { LanguageProvider } from '@/app/i18n';
 import 'swiper/css';
 import 'swiper/css/pagination';
 import './scss/index.scss';
-import { Poppins, Open_Sans } from 'next/font/google';
+import { Cairo, Poppins, Open_Sans } from 'next/font/google';
 
 const poppins = Poppins({
   subsets: ['latin'],
@@ -17,22 +18,34 @@ const openSans = Open_Sans({
   weight: ['400', '600', '700'],
   variable: '--secondary-font',
 });
+const cairo = Cairo({
+  subsets: ['arabic', 'latin'],
+  weight: ['400', '600', '700'],
+  variable: '--arabic-font',
+  preload: false,
+});
 
-export default function RootLayout({ children, params }) {
-const lang = params.lang || "en";
+export default function RootLayout({ children }) {
+  const lang = cookies().get('lang')?.value === 'ar' ? 'ar' : 'en';
 
   return (
-    <html lang={lang} dir={lang === "ar" ? "rtl" : "ltr"}>
+    <html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <head>
         <meta name="author" content="Laralink" />
         <link rel="icon" href="/images/favicon.ico" sizes="any" />
-        <title>A2 Labz - IT Solutions</title>
+        <title>
+          {lang === 'ar'
+            ? 'A2 Labz - حلول تقنية المعلومات'
+            : 'A2 Labz - IT Solutions'}
+        </title>
       </head>
-      <body className={`${openSans.variable} ${poppins.variable}`}>
-        <Header />
-        <CustomCursor />
-        {children}
-        <Footer />
+      <body className={`${openSans.variable} ${poppins.variable} ${cairo.variable}`}>
+        <LanguageProvider initialLang={lang}>
+          <Header />
+          <CustomCursor />
+          {children}
+          <Footer />
+        </LanguageProvider>
       </body>
     </html>
   );
