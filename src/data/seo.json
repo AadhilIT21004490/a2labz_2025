@@ -1,0 +1,112 @@
+{
+  "/": {
+    "en": {
+      "title": "Web, Software & AI Company in Saudi Arabia & Sri Lanka | A2 Labz",
+      "description": "A2 Labz builds websites, online stores, mobile apps, custom software and AI agents for businesses in Saudi Arabia, Sri Lanka and worldwide. Get a quote."
+    },
+    "ar": {
+      "title": "شركة برمجيات وتصميم مواقع في السعودية وسريلانكا | A2 Labz",
+      "description": "تطوّر A2 Labz المواقع والمتاجر الإلكترونية وتطبيقات الجوال والبرمجيات المخصصة ووكلاء الذكاء الاصطناعي للشركات في السعودية وسريلانكا وحول العالم. اطلب عرض سعر."
+    }
+  },
+  "/about": {
+    "en": {
+      "title": "About A2 Labz | IT Company in Riyadh & Colombo",
+      "description": "Meet A2 Labz: how we grew from a digital agency into a full IT, software and AI company, and how we work with our clients."
+    },
+    "ar": {
+      "title": "من نحن | A2 Labz شركة تقنية معلومات في الرياض وكولومبو",
+      "description": "تعرّف على A2 Labz: كيف تطورنا من وكالة رقمية إلى شركة متكاملة لتقنية المعلومات والبرمجيات والذكاء الاصطناعي، وكيف نعمل مع عملائنا."
+    }
+  },
+  "/service": {
+    "en": {
+      "title": "Web, App, AI & Branding Services | A2 Labz",
+      "description": "Explore A2 Labz services: e-commerce, custom software, AI agents, data science, UX/UI design, mobile apps, cloud, branding and SEO."
+    },
+    "ar": {
+      "title": "خدمات تصميم المواقع والتطبيقات والذكاء الاصطناعي | A2 Labz",
+      "description": "استكشف خدمات A2 Labz: التجارة الإلكترونية والبرمجيات المخصصة ووكلاء الذكاء الاصطناعي وعلم البيانات وتصميم الواجهات وتطبيقات الجوال والسحابة والهوية التجارية وتحسين محركات البحث."
+    }
+  },
+  "/portfolio": {
+    "en": {
+      "title": "Our Work: Websites, Apps & Branding | A2 Labz",
+      "description": "See recent A2 Labz work: web applications, mobile apps and brand identities built for clients."
+    },
+    "ar": {
+      "title": "أعمالنا: مواقع وتطبيقات وهويات تجارية | A2 Labz",
+      "description": "شاهد أحدث أعمال A2 Labz: تطبيقات ويب وتطبيقات جوال وهويات تجارية صُممت لعملائنا."
+    }
+  },
+  "/contact": {
+    "en": {
+      "title": "Contact A2 Labz | Riyadh & Colombo Offices",
+      "description": "Contact A2 Labz about your next project. Reach our teams in Colombo, Sri Lanka and Riyadh, Saudi Arabia by phone, email or the contact form."
+    },
+    "ar": {
+      "title": "تواصل معنا | مكاتب A2 Labz في الرياض وكولومبو",
+      "description": "تواصل مع A2 Labz بشأن مشروعك القادم. يمكنك الوصول إلى فريقينا في كولومبو بسريلانكا والرياض بالسعودية عبر الهاتف أو البريد الإلكتروني أو نموذج التواصل."
+    }
+  },
+  "/team": {
+    "en": {
+      "title": "Our Team | A2 Labz",
+      "description": "Meet the A2 Labz team: software engineers, data scientists, analysts and consultants."
+    },
+    "ar": {
+      "title": "فريقنا | A2 Labz",
+      "description": "تعرّف على فريق A2 Labz: مهندسو برمجيات وعلماء بيانات ومحللون واستشاريون."
+    }
+  },
+  "/faq": {
+    "en": {
+      "title": "Frequently Asked Questions | A2 Labz",
+      "description": "Answers to frequently asked questions about working with A2 Labz."
+    },
+    "ar": {
+      "title": "الأسئلة الشائعة | A2 Labz",
+      "description": "إجابات عن الأسئلة الشائعة حول العمل مع A2 Labz."
+    }
+  },
+  "/privacy": {
+    "en": {
+      "title": "Privacy Policy | A2 Labz",
+      "description": "How A2 Labz collects, uses and protects your personal data."
+    },
+    "ar": {
+      "title": "سياسة الخصوصية | A2 Labz",
+      "description": "كيف تجمع A2 Labz بياناتك الشخصية وتستخدمها وتحميها."
+    }
+  },
+  "/terms": {
+    "en": {
+      "title": "Terms & Conditions | A2 Labz",
+      "description": "The terms and conditions for using the A2 Labz website."
+    },
+    "ar": {
+      "title": "الشروط والأحكام | A2 Labz",
+      "description": "الشروط والأحكام الخاصة باستخدام موقع A2 Labz."
+    }
+  },
+  "/saudi-arabia": {
+    "en": {
+      "title": "Web & Software Company in Riyadh, Saudi Arabia | A2 Labz",
+      "description": "A2 Labz in Riyadh builds Arabic and English websites, online stores, mobile apps, custom software and AI agents for businesses across Saudi Arabia."
+    },
+    "ar": {
+      "title": "شركة برمجة وتصميم مواقع في الرياض، السعودية | A2 Labz",
+      "description": "تصمم A2 Labz في الرياض مواقع ومتاجر إلكترونية بالعربية والإنجليزية، وتطوّر تطبيقات الجوال والبرمجيات المخصصة ووكلاء الذكاء الاصطناعي للشركات في أنحاء السعودية."
+    }
+  },
+  "/sri-lanka": {
+    "en": {
+      "title": "Web & Software Company in Colombo, Sri Lanka | A2 Labz",
+      "description": "A2 Labz in Colombo builds websites, student portals, online stores, mobile apps and brand identities for businesses and institutes across Sri Lanka."
+    },
+    "ar": {
+      "title": "شركة برمجيات وتصميم مواقع في كولومبو، سريلانكا | A2 Labz",
+      "description": "تطوّر A2 Labz في كولومبو المواقع وبوابات الطلاب والمتاجر الإلكترونية وتطبيقات الجوال والهويات التجارية للشركات والمؤسسات التعليمية في سريلانكا."
+    }
+  }
+}

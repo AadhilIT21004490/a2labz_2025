@@ -32,7 +32,7 @@ const accordionData = [
 ];
 
 
-export default function Accordion() {
+export default function Accordion({ data = accordionData }) {
   const { t } = useLanguage();
   const [selected, setSelected] = useState(0);
   const handelToggle = index => {
@@ -44,7 +44,7 @@ export default function Accordion() {
 
   return (
     <Div className="cs-accordians cs-style1">
-      {accordionData.map((item, index) => (
+      {data.map((item, index) => (
         <Div
           className={`cs-accordian ${selected === index ? 'active' : ''}`}
           key={index}

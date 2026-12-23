@@ -1,0 +1,174 @@
+{
+  "saudi-arabia": {
+    "projects": [
+      5,
+      6,
+      1,
+      14,
+      2,
+      17
+    ],
+    "en": {
+      "heading": "Web, Software & AI Company in Saudi Arabia",
+      "breadcrumb": "Saudi Arabia",
+      "subtitle": "Our Riyadh office",
+      "title": "Digital products for Saudi businesses",
+      "paragraphs": [
+        "A2 Labz has an office in Al Aarid, Riyadh, and serves businesses across the Kingdom. We design and build company websites, online stores, mobile apps, custom software and AI agents.",
+        "Your customers may search in Arabic or in English. We build websites in both, with proper right-to-left layouts, so each visitor can read your site comfortably and find it in their own language.",
+        "One team handles your project from the first idea to launch and support: design, development, branding, cloud and search engine optimisation."
+      ],
+      "phoneLabel": "Call our Riyadh number",
+      "workTitle": "Work from the Gulf and beyond",
+      "workSubtitle": "Selected Projects",
+      "faqTitle": "Working with us in Saudi Arabia",
+      "faqSubtitle": "FAQ’s",
+      "faq": [
+        {
+          "question": "Do you have an office in Saudi Arabia?",
+          "answer": "Yes. Our office is at RRDE3390, 7853, Al Aarid, Riyadh 13335. Call +966533804575 to arrange a meeting."
+        },
+        {
+          "question": "Can you build my website in both Arabic and English?",
+          "answer": "Yes. We build bilingual websites with a proper right-to-left Arabic layout, and give each language its own address so both can appear in Google."
+        },
+        {
+          "question": "Do you work with businesses outside Riyadh?",
+          "answer": "Yes. We can work with you online anywhere in the Kingdom, including Jeddah and Dammam, with regular demos and updates throughout the project."
+        },
+        {
+          "question": "How long does a website take?",
+          "answer": "A simple website may take 2–4 weeks, while custom software or AI solutions may take 1–4 months. We give you a clear timeline once we understand what you need."
+        }
+      ]
+    },
+    "ar": {
+      "heading": "شركة برمجة وتصميم مواقع وذكاء اصطناعي في السعودية",
+      "breadcrumb": "المملكة العربية السعودية",
+      "subtitle": "مكتبنا في الرياض",
+      "title": "منتجات رقمية للشركات السعودية",
+      "paragraphs": [
+        "يقع مكتب A2 Labz في حي العارض بالرياض، ونخدم الشركات في أنحاء المملكة. نصمم ونطوّر مواقع الشركات والمتاجر الإلكترونية وتطبيقات الجوال والبرمجيات المخصصة ووكلاء الذكاء الاصطناعي.",
+        "قد يبحث عملاؤك بالعربية أو بالإنجليزية. لذلك نبني المواقع باللغتين مع تصميم صحيح من اليمين إلى اليسار، ليقرأ كل زائر موقعك براحة ويجده بلغته.",
+        "يتولى فريق واحد مشروعك من الفكرة الأولى حتى الإطلاق والدعم: التصميم والتطوير والهوية التجارية والحلول السحابية وتحسين محركات البحث."
+      ],
+      "phoneLabel": "اتصل برقمنا في الرياض",
+      "workTitle": "أعمال من الخليج وخارجه",
+      "workSubtitle": "مشاريع مختارة",
+      "faqTitle": "العمل معنا في السعودية",
+      "faqSubtitle": "الأسئلة الشائعة",
+      "faq": [
+        {
+          "question": "هل لديكم مكتب في السعودية؟",
+          "answer": "نعم. يقع مكتبنا في RRDE3390، 7853، حي العارض، الرياض 13335. اتصل على ⁦+966533804575⁩ لترتيب اجتماع."
+        },
+        {
+          "question": "هل يمكنكم تصميم موقعي بالعربية والإنجليزية؟",
+          "answer": "نعم. نبني مواقع ثنائية اللغة بتصميم عربي صحيح من اليمين إلى اليسار، ونمنح كل لغة عنوانًا خاصًا بها ليظهر كلاهما في جوجل."
+        },
+        {
+          "question": "هل تعملون مع شركات خارج الرياض؟",
+          "answer": "نعم. يمكننا العمل معك عن بُعد في أي مكان بالمملكة، بما في ذلك جدة والدمام، مع عروض وتحديثات منتظمة طوال المشروع."
+        },
+        {
+          "question": "كم يستغرق إنشاء الموقع؟",
+          "answer": "قد يستغرق الموقع البسيط من أسبوعين إلى 4 أسابيع، بينما قد تستغرق البرمجيات المخصصة أو حلول الذكاء الاصطناعي من شهر إلى 4 أشهر. نقدم لك جدولًا زمنيًا واضحًا بعد فهم احتياجاتك."
+        }
+      ]
+    },
+    "phones": [
+      "+966533804575"
+    ],
+    "address": {
+      "en": "RRDE3390, 7853, Al Aarid, Riyadh 13335, Saudi Arabia",
+      "ar": "RRDE3390، 7853، حي العارض، الرياض 13335، المملكة العربية السعودية"
+    }
+  },
+  "sri-lanka": {
+    "projects": [
+      16,
+      17,
+      3,
+      15,
+      4,
+      9,
+      10
+    ],
+    "en": {
+      "heading": "Web, Software & AI Company in Sri Lanka",
+      "breadcrumb": "Sri Lanka",
+      "subtitle": "Our Colombo office",
+      "title": "Digital products for Sri Lankan businesses",
+      "paragraphs": [
+        "A2 Labz has an office on Elvitigala Mawatha in Colombo 8. We design and build company websites, online stores, mobile apps, custom software and AI agents for businesses and institutes across Sri Lanka.",
+        "Our work here includes the student portal and website for ACL Academy, the IIBT Campus website, the Ceylon Lueur gemstone web app, and branding for iBlack and AWA Industries.",
+        "One team handles your project from the first idea to launch and support: design, development, branding, cloud and search engine optimisation."
+      ],
+      "phoneLabel": "Call our Colombo numbers",
+      "workTitle": "Our work in Sri Lanka",
+      "workSubtitle": "Selected Projects",
+      "faqTitle": "Working with us in Sri Lanka",
+      "faqSubtitle": "FAQ’s",
+      "faq": [
+        {
+          "question": "Where is your office in Sri Lanka?",
+          "answer": "Our office is at 166/16, Elvitigala Mw, Colombo 8. Call +94 75 220 3374 or +94 76 661 1917 to arrange a meeting."
+        },
+        {
+          "question": "Do you build systems for schools and institutes?",
+          "answer": "Yes. For ACL Academy we built a portal that manages course registrations, students, batches, notices and payments, together with their public website."
+        },
+        {
+          "question": "Can you build an online store for customers abroad?",
+          "answer": "Yes. We build online stores with product management, checkout, payment gateway integration and shipping, for customers in Sri Lanka or overseas."
+        },
+        {
+          "question": "How long does a website take?",
+          "answer": "A simple website may take 2–4 weeks, while custom software or AI solutions may take 1–4 months. We give you a clear timeline once we understand what you need."
+        }
+      ]
+    },
+    "ar": {
+      "heading": "شركة برمجيات وتصميم مواقع وذكاء اصطناعي في سريلانكا",
+      "breadcrumb": "سريلانكا",
+      "subtitle": "مكتبنا في كولومبو",
+      "title": "منتجات رقمية للشركات في سريلانكا",
+      "paragraphs": [
+        "يقع مكتب A2 Labz في شارع إلفيتيغالا ماواثا في كولومبو 8. نصمم ونطوّر مواقع الشركات والمتاجر الإلكترونية وتطبيقات الجوال والبرمجيات المخصصة ووكلاء الذكاء الاصطناعي للشركات والمؤسسات التعليمية في سريلانكا.",
+        "تشمل أعمالنا هنا بوابة الطلاب والموقع الإلكتروني لأكاديمية ACL Academy، وموقع IIBT Campus، وتطبيق الويب للأحجار الكريمة Ceylon Lueur، والهوية التجارية لكل من iBlack وAWA Industries.",
+        "يتولى فريق واحد مشروعك من الفكرة الأولى حتى الإطلاق والدعم: التصميم والتطوير والهوية التجارية والحلول السحابية وتحسين محركات البحث."
+      ],
+      "phoneLabel": "اتصل بأرقامنا في كولومبو",
+      "workTitle": "أعمالنا في سريلانكا",
+      "workSubtitle": "مشاريع مختارة",
+      "faqTitle": "العمل معنا في سريلانكا",
+      "faqSubtitle": "الأسئلة الشائعة",
+      "faq": [
+        {
+          "question": "أين يقع مكتبكم في سريلانكا؟",
+          "answer": "يقع مكتبنا في 166/16، إلفيتيغالا ماواثا، كولومبو 8. اتصل على ⁦+94 75 220 3374⁩ أو ⁦+94 76 661 1917⁩ لترتيب اجتماع."
+        },
+        {
+          "question": "هل تطوّرون أنظمة للمدارس والمعاهد؟",
+          "answer": "نعم. طوّرنا لأكاديمية ACL Academy بوابة لإدارة التسجيل في الدورات والطلاب والدفعات والإعلانات والمدفوعات، إلى جانب موقعها الإلكتروني."
+        },
+        {
+          "question": "هل يمكنكم إنشاء متجر إلكتروني لعملاء في الخارج؟",
+          "answer": "نعم. نبني متاجر إلكترونية تشمل إدارة المنتجات وإتمام الشراء وربط بوابات الدفع والشحن، للعملاء داخل سريلانكا وخارجها."
+        },
+        {
+          "question": "كم يستغرق إنشاء الموقع؟",
+          "answer": "قد يستغرق الموقع البسيط من أسبوعين إلى 4 أسابيع، بينما قد تستغرق البرمجيات المخصصة أو حلول الذكاء الاصطناعي من شهر إلى 4 أشهر. نقدم لك جدولًا زمنيًا واضحًا بعد فهم احتياجاتك."
+        }
+      ]
+    },
+    "phones": [
+      "+94 75 220 3374",
+      "+94 76 661 1917"
+    ],
+    "address": {
+      "en": "166/16, Elvitigala Mw, Colombo 8, Sri Lanka",
+      "ar": "166/16، إلفيتيغالا ماواثا، كولومبو 8، سريلانكا"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Icon } from '@iconify/react';
-import Link from 'next/link';
+import Link from '@/app/ui/LocalLink';
 import Div from '../Div';
 
 export default function Team({

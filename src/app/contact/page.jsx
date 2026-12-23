@@ -72,6 +72,7 @@ export default function ContactPage() {
             <SectionHeading
               title="Do you have a project <br/>in your mind?"
               subtitle="Getting Touch"
+              titleTag="h1"
             />
             <Spacing lg="55" md="30" />
             <ContactInfoWidget withIcon />

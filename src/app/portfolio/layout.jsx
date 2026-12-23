@@ -1,6 +1,6 @@
-import { describe } from '@/app/seo';
+import { pageMetadata } from '@/app/seo';
 
-export const generateMetadata = () => describe('/portfolio');
+export const generateMetadata = () => pageMetadata('/portfolio');
 
 export default function PortfolioLayout({ children }) {
   return children;

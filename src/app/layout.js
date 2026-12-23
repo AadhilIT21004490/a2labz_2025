@@ -1,8 +1,10 @@
-import { cookies } from 'next/headers';
 import Header from '@/app/ui/Header';
 import CustomCursor from '@/app/ui/CustomCursor';
 import Footer from '@/app/ui/Footer';
-import { describe } from '@/app/seo';
+import { getLang } from '@/app/i18n/server';
+import { SITE_URL } from '@/app/seo';
+import { organization } from '@/app/organization';
+import JsonLd from '@/app/ui/JsonLd';
 import { LanguageProvider } from '@/app/i18n';
 import 'swiper/css';
 import 'swiper/css/pagination';
@@ -26,25 +28,24 @@ const cairo = Cairo({
   preload: false,
 });
 
-// Pages without their own description use this one
-export const generateMetadata = () => describe('/');
+// Titles and descriptions of the pages are in src/data/seo.json
+export const metadata = {
+  metadataBase: new URL(SITE_URL),
+  title: 'A2 Labz - IT Solutions',
+};
 
 export default function RootLayout({ children }) {
-  const lang = cookies().get('lang')?.value === 'ar' ? 'ar' : 'en';
+  const lang = getLang();
 
   return (
     <html lang={lang} dir={lang === 'ar' ? 'rtl' : 'ltr'}>
       <head>
-        <meta name="author" content="Laralink" />
+        <meta name="author" content="A2 Labz" />
         <link rel="icon" href="/images/favicon.ico" sizes="any" />
-        <title>
-          {lang === 'ar'
-            ? 'A2 Labz - حلول تقنية المعلومات'
-            : 'A2 Labz - IT Solutions'}
-        </title>
       </head>
       <body className={`${openSans.variable} ${poppins.variable} ${cairo.variable}`}>
-        <LanguageProvider initialLang={lang}>
+        <JsonLd data={organization} />
+        <LanguageProvider lang={lang}>
           <Header />
           <CustomCursor />
           <main>{children}</main>

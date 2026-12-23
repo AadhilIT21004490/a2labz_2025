@@ -1,4 +1,3 @@
-'use client';
 import Cta from '@/app/ui/Cta';
 import Div from '@/app/ui/Div';
 import FunFact from '@/app/ui/FunFact';
@@ -12,6 +11,9 @@ import TestimonialSlider from '@/app/ui/Slider/TestimonialSlider';
 import Spacing from '@/app/ui/Spacing';
 import portfolioData from "@/data/portfolioData.json";
 import socialLinks from "@/data/socialLinks.json";
+import { pageMetadata } from "@/app/seo";
+
+export const generateMetadata = () => pageMetadata('/');
 
 // FunFact Data
 const funfaceData = [
@@ -181,7 +183,7 @@ export default function Home() {
       {/* Start CTA Section */}
       <Div className="container">
         <Cta
-          title="Let’s disscus, make <br />something <i>cool</i> together"
+          title="Let’s discuss and make <br />something <i>cool</i> together"
           btnText="Apply For Meeting"
           btnLink="/contact"
           bgSrc="/images/cta_bg.jpeg"

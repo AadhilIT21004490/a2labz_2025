@@ -2,7 +2,7 @@
 import { Translate } from '@/app/i18n';
 import { useEffect, useState } from 'react';
 import Div from '../Div';
-import Link from 'next/link';
+import Link from '@/app/ui/LocalLink';
 import DropDown from './DropDown';
 import ContactInfoWidget from '../Widget/ContactInfoWidget';
 import Newsletter from '../Widget/Newsletter';
@@ -180,7 +180,7 @@ export default function Header({ variant }) {
                     </li>
                     <li className="menu-item-has-children">
                       <Link
-                        href="/"
+                        href="/service"
                         onClick={() => setMobileToggle(false)}
                       >
                         Services

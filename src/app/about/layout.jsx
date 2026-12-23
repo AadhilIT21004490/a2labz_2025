@@ -1,6 +1,6 @@
-import { describe } from '@/app/seo';
+import { pageMetadata } from '@/app/seo';
 
-export const generateMetadata = () => describe('/about');
+export const generateMetadata = () => pageMetadata('/about');
 
 export default function AboutLayout({ children }) {
   return children;

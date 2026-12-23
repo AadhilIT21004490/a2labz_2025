@@ -1,7 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+import Link from '@/app/ui/LocalLink';
 import { Icon } from '@iconify/react';
 import { useLanguage } from '@/app/i18n';
 import Button from '../Button';

@@ -34,7 +34,7 @@ export default function PortfolioDetails({ params }) {
 
         <Div className="row">
           <Div className="col-lg-6">
-            <SectionHeading title={data.title} subtitle={data.category}>
+            <SectionHeading title={data.title} subtitle={data.category} titleTag="h1">
               <Spacing lg="40" md="20" />
               <p style={{ textAlign: "justify" }}>{data.descrption}</p>
             </SectionHeading>

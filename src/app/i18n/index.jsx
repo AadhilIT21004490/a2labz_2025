@@ -1,34 +1,15 @@
 'use client';
-import { Children, cloneElement, createContext, isValidElement, useContext, useState } from 'react';
+import { Children, cloneElement, createContext, isValidElement, useContext } from 'react';
 import ar from '@/data/ar.json';
 
 // Translations live in src/data/ar.json, keyed by the English text on the page.
 // Text without an entry is shown in English.
 
-const LanguageContext = createContext({ lang: 'en', setLang: () => {} });
+const LanguageContext = createContext('en');
 
-const titles = {
-  en: 'A2 Labz - IT Solutions',
-  ar: 'A2 Labz - حلول تقنية المعلومات',
-};
-
-export function LanguageProvider({ initialLang, children }) {
-  const [lang, setLangState] = useState(initialLang);
-
-  const setLang = next => {
-    // Read by the root layout, so the next page load is already in this language
-    document.cookie = `lang=${next}; path=/; max-age=31536000; samesite=lax`;
-    document.documentElement.lang = next;
-    document.documentElement.dir = next === 'ar' ? 'rtl' : 'ltr';
-    document.title = titles[next];
-    setLangState(next);
-  };
-
-  return (
-    <LanguageContext.Provider value={{ lang, setLang }}>
-      {children}
-    </LanguageContext.Provider>
-  );
+/** The language comes from the address: /ar/... is Arabic. */
+export function LanguageProvider({ lang, children }) {
+  return <LanguageContext.Provider value={lang}>{children}</LanguageContext.Provider>;
 }
 
 function translate(text, lang) {
@@ -39,8 +20,8 @@ function translate(text, lang) {
 }
 
 export function useLanguage() {
-  const { lang, setLang } = useContext(LanguageContext);
-  return { lang, setLang, t: text => translate(text, lang) };
+  const lang = useContext(LanguageContext);
+  return { lang, t: text => translate(text, lang) };
 }
 
 /** Translates every piece of text written directly inside it. */

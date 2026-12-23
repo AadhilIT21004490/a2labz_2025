@@ -6,12 +6,12 @@ import Button from '../Button'
 import Spacing from '../Spacing'
 import Div from '../Div';
 
-export default function SectionHeading({title, subtitle, btnLink, btnText, variant, children}) {
+export default function SectionHeading({title, subtitle, btnLink, btnText, variant, titleTag: Title = 'h2', children}) {
   const { t } = useLanguage();
   return (
     <Div className={variant ? `cs-section_heading ${variant}` : `cs-section_heading cs-style1`}>
       <h3 className="cs-section_subtitle">{parse(t(subtitle))}</h3>
-      <h2 className="cs-section_title">{parse(t(title))}</h2>
+      <Title className="cs-section_title">{parse(t(title))}</Title>
       {children}
       {btnText && (
         <>

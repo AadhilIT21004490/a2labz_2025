@@ -1,7 +1,7 @@
 'use client';
 import { useLanguage } from '@/app/i18n';
 import React from 'react';
-import Link from "next/link";;
+import Link from '@/app/ui/LocalLink';
 import Div from '../Div';
 
 export default function PageHeading({ title, bgSrc, pageLinkText }) {

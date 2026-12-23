@@ -2,6 +2,7 @@
 import { Translate } from '@/app/i18n';
 import React from 'react'
 import { Icon } from '@iconify/react';
+import Link from '@/app/ui/LocalLink';
 
 export default function ContactInfoWidget({withIcon, title}) {
   return (
@@ -17,7 +18,7 @@ export default function ContactInfoWidget({withIcon, title}) {
           contact.a2labz@gmail.com
         </li>
         <li className="cs-contact_country">
-          <strong>Sri Lanka</strong>
+          <Link href="/sri-lanka"><strong>Sri Lanka</strong></Link>
           <img src="/images/lk.webp" alt="" width={30} height={15} />
         </li>
         <li>
@@ -25,7 +26,7 @@ export default function ContactInfoWidget({withIcon, title}) {
           166/16, Elvitigala Mw <br/>Colombo - 8, Sri Lanka
         </li>
         <li className="cs-contact_country">
-          <strong>Saudi Arabia</strong>
+          <Link href="/saudi-arabia"><strong>Saudi Arabia</strong></Link>
           <img src="/images/ksa.webp" alt="" width={30} height={20} />
         </li>
         <li>

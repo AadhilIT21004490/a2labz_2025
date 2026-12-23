@@ -14,6 +14,7 @@ export default function TermsPage() {
         <SectionHeading
           title="A2 Labz Important Terms & Conditions"
           subtitle="Terms & Conditions"
+          titleTag="h1"
           variant="cs-style1 text-center"
         />
         <Spacing lg="90" md="45" />

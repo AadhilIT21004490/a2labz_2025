@@ -1,6 +1,6 @@
-import { describe } from '@/app/seo';
+import { pageMetadata } from '@/app/seo';
 
-export const generateMetadata = () => describe('/privacy');
+export const generateMetadata = () => pageMetadata('/privacy');
 
 export default function PrivacyLayout({ children }) {
   return children;

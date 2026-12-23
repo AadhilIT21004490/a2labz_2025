@@ -247,7 +247,7 @@ export default function AboutPage() {
       {/* Start CTA Section */}
       <Div className="container">
         <Cta
-          title="Let’s disscus, make <br />something <i>cool</i> together"
+          title="Let’s discuss and make <br />something <i>cool</i> together"
           btnText="Apply For Meeting"
           btnLink="/contact"
           bgSrc="/images/cta_bg.jpeg"

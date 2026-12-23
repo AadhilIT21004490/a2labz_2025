@@ -12,7 +12,7 @@ export default function PrivacyPage() {
         <Div className="cs-shape_2"></Div>
         <Div className="container">
           <Spacing lg="145" md="80" />
-          <h2 className="cs-font_38 text-center">Privacy Policy</h2>
+          <h1 className="cs-font_38 text-center">Privacy Policy</h1>
 
           <div>
             <div className="container py-5">
