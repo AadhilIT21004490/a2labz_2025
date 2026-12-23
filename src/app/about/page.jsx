@@ -7,7 +7,6 @@ import FunFact from "@/app/ui/FunFact";
 import PageHeading from "@/app/ui/PageHeading";
 import FounderMessage from "@/app/ui/FounderMessage";
 import SectionHeading from "@/app/ui/SectionHeading";
-import TeamSlider from "@/app/ui/Slider/TeamSlider";
 import Spacing from "@/app/ui/Spacing";
 import aboutImg from "../../../public/images/about_img_1.jpeg";
 import aboutImg2 from "../../../public/images/about_img_2.jpeg";

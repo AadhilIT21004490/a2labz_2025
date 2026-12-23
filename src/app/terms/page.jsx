@@ -1,8 +1,6 @@
 "use client";
 import { Translate } from '@/app/i18n';
-import Cta from "@/app/ui/Cta";
 import Div from "@/app/ui/Div";
-import PageHeading from "@/app/ui/PageHeading";
 import SectionHeading from "@/app/ui/SectionHeading";
 import Spacing from "@/app/ui/Spacing";
 import Image from "next/image";
