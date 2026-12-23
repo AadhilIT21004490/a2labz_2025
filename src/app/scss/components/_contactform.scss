@@ -1,0 +1,274 @@
+.cs-contact {
+  position: relative;
+  .container {
+    position: relative;
+  }
+  .cs-glow_backdrop span {
+    left: 45%;
+    &:nth-child(2) {
+      left: 68%;
+    }
+    &:nth-child(3) {
+      left: 52%;
+    }
+  }
+}
+.cs-contact_form {
+  @include glass(rgba($white, 0.06), 24px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  padding: 36px;
+  border-radius: 28px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba($white, 0.22);
+}
+
+// Project type
+.cs-contact_types {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  min-width: 0;
+  margin: 0 0 8px;
+  padding: 0;
+  border: 0;
+  legend {
+    margin-bottom: 14px;
+    color: $white;
+    font-family: var(--primary-font), sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+  }
+  label {
+    position: relative;
+    margin: 0;
+    cursor: pointer;
+  }
+  // Invisible but still there, for the keyboard and the "required" message
+  input {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+  }
+  span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 16px;
+    border: 1px solid rgba($white, 0.18);
+    border-radius: 50px;
+    background: rgba(#000, 0.2);
+    color: rgba($white, 0.85);
+    font-size: 14px;
+    line-height: 1.5em;
+    transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+  }
+  label:hover span {
+    border-color: rgba($white, 0.45);
+  }
+  input:checked + span {
+    border-color: $accent;
+    background: rgba(255, 74, 23, 0.28);
+    color: $white;
+  }
+  input:focus-visible + span {
+    outline: 2px solid $white;
+    outline-offset: 2px;
+  }
+}
+
+// Fields: the label sits inside and moves up once the field is used
+.cs-contact_field {
+  position: relative;
+  &:nth-of-type(1),
+  &:nth-of-type(4) {
+    grid-column: 1 / -1;
+  }
+  input,
+  textarea {
+    display: block;
+    width: 100%;
+    padding: 27px 18px 9px;
+    padding-inline-start: 50px;
+    border: 1px solid rgba($white, 0.18);
+    border-radius: 16px;
+    outline: none;
+    background: rgba(#000, 0.25);
+    color: $white;
+    color-scheme: dark;
+    line-height: 1.5em;
+    transition: border-color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+    &:hover {
+      border-color: rgba($white, 0.35);
+    }
+    &:focus {
+      border-color: $accent;
+      background: rgba(#000, 0.4);
+      box-shadow: 0 0 0 4px rgba(255, 74, 23, 0.18);
+    }
+    // Keeps the browser's autofill from painting the field white
+    &:-webkit-autofill {
+      box-shadow: inset 0 0 0 100px #1d1d1f;
+      -webkit-text-fill-color: $white;
+    }
+  }
+  textarea {
+    min-height: 150px;
+    resize: vertical;
+  }
+  label {
+    position: absolute;
+    top: 18px;
+    inset-inline-start: 50px;
+    margin: 0;
+    color: rgba($white, 0.75);
+    font-size: 16px;
+    line-height: 1.5em;
+    pointer-events: none;
+    transform-origin: left top;
+    transition: transform 0.2s ease;
+  }
+  input:focus + label,
+  textarea:focus + label,
+  input:not(:placeholder-shown) + label,
+  textarea:not(:placeholder-shown) + label {
+    transform: translateY(-11px) scale(0.78);
+  }
+  svg {
+    position: absolute;
+    top: 21px;
+    inset-inline-start: 18px;
+    color: rgba($white, 0.6);
+    font-size: 18px;
+    pointer-events: none;
+    transition: color 0.3s ease;
+  }
+  &:focus-within svg {
+    color: $accent;
+  }
+}
+
+.cs-contact_submit {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 6px;
+  padding: 16px 28px;
+  border: 0;
+  border-radius: 16px;
+  background: #d63a0c; // Darker than $accent, so the white text is easy to read
+  color: $white;
+  font-weight: 600;
+  line-height: 1.5em;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  &:hover:not(:disabled) {
+    background: #bd320a;
+    box-shadow: 0 12px 34px rgba(255, 74, 23, 0.4);
+  }
+  &:focus-visible {
+    outline: 2px solid $white;
+    outline-offset: 3px;
+  }
+  &:disabled {
+    opacity: 0.7;
+    cursor: wait;
+  }
+  .spin {
+    animation: contact-spin 1s linear infinite;
+  }
+}
+@keyframes contact-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.cs-contact_error {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  color: #ff9d85;
+}
+
+// Shown in place of the form once the message is sent
+.cs-contact_sent {
+  grid-template-columns: minmax(0, 1fr);
+  align-content: center;
+  justify-items: center;
+  min-height: 480px;
+  text-align: center;
+  h2,
+  p {
+    margin: 0;
+  }
+  h2 {
+    font-size: 28px;
+  }
+}
+.cs-contact_check {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #d63a0c;
+  color: $white;
+  font-size: 40px;
+}
+.cs-contact_again {
+  margin-top: 8px;
+  padding: 10px 22px;
+  border: 1px solid rgba($white, 0.3);
+  border-radius: 50px;
+  background: transparent;
+  color: $white;
+  &:hover,
+  &:focus-visible {
+    border-color: $accent;
+  }
+}
+
+[dir='rtl'] {
+  .cs-contact_field {
+    // Email and phone are typed left to right but sit on the right
+    input[dir='ltr'] {
+      padding-right: 50px;
+      padding-left: 18px;
+      text-align: right;
+    }
+    label {
+      transform-origin: right top;
+    }
+  }
+  .cs-contact_submit svg:not(.spin) {
+    transform: scaleX(-1);
+  }
+}
+
+@media (max-width: 575px) {
+  .cs-contact_form {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+    padding: 24px 18px;
+    border-radius: 22px;
+  }
+  .cs-contact_types span {
+    padding: 8px 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cs-contact_field label,
+  .cs-contact_submit .spin {
+    transition: none;
+    animation: none;
+  }
+}
